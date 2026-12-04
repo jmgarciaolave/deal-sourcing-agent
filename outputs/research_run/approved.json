@@ -1,0 +1,20 @@
+{
+  "approved_company_ids": [
+    1,
+    5,
+    6,
+    26,
+    14,
+    13,
+    17,
+    9,
+    30,
+    2,
+    16,
+    33,
+    3,
+    24,
+    11
+  ],
+  "instructions": "Edit this list, then run `draft`."
+}

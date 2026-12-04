@@ -1,0 +1,220 @@
+[
+  {
+    "company_id": 1,
+    "company": "ch-aviation",
+    "subject": "Question about ch-aviation",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and ch-aviation stood out: ch-aviation sells aviation intelligence: databases and news on airline and business-jet operators, aircraft, airports, schedules, operator contacts and airframe MRO.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "status": "pending_human_review",
+    "placeholders": [
+      "first_name",
+      "sender_name",
+      "school_line"
+    ],
+    "review_flags": [],
+    "note": "Draft only. Verify the contact, fill the placeholders, and send manually."
+  },
+  {
+    "company_id": 2,
+    "company": "PartsBase",
+    "subject": "Question about PartsBase",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and PartsBase stood out: PartsBase runs an online B2B marketplace and parts locator for aviation, aerospace and defense.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "status": "pending_human_review",
+    "placeholders": [
+      "first_name",
+      "sender_name",
+      "school_line"
+    ],
+    "review_flags": [
+      "size: likely too small or too large"
+    ],
+    "note": "Draft only. Verify the contact, fill the placeholders, and send manually."
+  },
+  {
+    "company_id": 3,
+    "company": "GlobalAir.com",
+    "subject": "Question about GlobalAir.com",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and GlobalAir.com stood out: GlobalAir.com runs an online aviation marketplace and information site.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "status": "pending_human_review",
+    "placeholders": [
+      "first_name",
+      "sender_name",
+      "school_line"
+    ],
+    "review_flags": [],
+    "note": "Draft only. Verify the contact, fill the placeholders, and send manually."
+  },
+  {
+    "company_id": 5,
+    "company": "AIC Title Service",
+    "subject": "Question about AIC Title Service",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and AIC Title Service stood out: AIC provides aircraft title searches and reports, escrow closings, FAA Aircraft Registry and International Registry filings, lien clearance and title insurance.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "status": "pending_human_review",
+    "placeholders": [
+      "first_name",
+      "sender_name",
+      "school_line"
+    ],
+    "review_flags": [],
+    "note": "Draft only. Verify the contact, fill the placeholders, and send manually."
+  },
+  {
+    "company_id": 6,
+    "company": "Insured Aircraft Title Service",
+    "subject": "Question about Insured Aircraft Title Service",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and Insured Aircraft Title Service stood out: It provides aircraft title searches, escrow, FAA document preparation and filing, and title and lien clearing.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "status": "pending_human_review",
+    "placeholders": [
+      "first_name",
+      "sender_name",
+      "school_line"
+    ],
+    "review_flags": [],
+    "note": "Draft only. Verify the contact, fill the placeholders, and send manually."
+  },
+  {
+    "company_id": 9,
+    "company": "AirNav Systems (RadarBox)",
+    "subject": "Question about AirNav Systems (RadarBox)",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and AirNav Systems (RadarBox) stood out: AirNav Systems is a flight data provider.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "status": "pending_human_review",
+    "placeholders": [
+      "first_name",
+      "sender_name",
+      "school_line"
+    ],
+    "review_flags": [],
+    "note": "Draft only. Verify the contact, fill the placeholders, and send manually."
+  },
+  {
+    "company_id": 11,
+    "company": "AirlineApps",
+    "subject": "Question about AirlineApps",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and AirlineApps stood out: It runs an online application service where pilots and other aviation job seekers fill in one application and submit it to many participating airlines.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "status": "pending_human_review",
+    "placeholders": [
+      "first_name",
+      "sender_name",
+      "school_line"
+    ],
+    "review_flags": [],
+    "note": "Draft only. Verify the contact, fill the placeholders, and send manually."
+  },
+  {
+    "company_id": 13,
+    "company": "mba Aviation",
+    "subject": "Question about mba Aviation",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and mba Aviation stood out: Aviation advisory firm (formerly Morten Beyer & Agnew).\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "status": "pending_human_review",
+    "placeholders": [
+      "first_name",
+      "sender_name",
+      "school_line"
+    ],
+    "review_flags": [],
+    "note": "Draft only. Verify the contact, fill the placeholders, and send manually."
+  },
+  {
+    "company_id": 14,
+    "company": "PASSUR Aerospace",
+    "subject": "Question about PASSUR Aerospace",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and PASSUR Aerospace stood out: PASSUR sells the ARiVA SaaS platform and aviation data services.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "status": "pending_human_review",
+    "placeholders": [
+      "first_name",
+      "sender_name",
+      "school_line"
+    ],
+    "review_flags": [
+      "location differs from the export: check it is the right company"
+    ],
+    "note": "Draft only. Verify the contact, fill the placeholders, and send manually."
+  },
+  {
+    "company_id": 16,
+    "company": "Spectro / Jet-Care",
+    "subject": "Question about Spectro / Jet-Care",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and Spectro / Jet-Care stood out: Laboratory condition-monitoring services: oil, hydraulic fluid, fuel, debris and filter analysis, plus engine trend monitoring by Gas Path Analysis.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "status": "pending_human_review",
+    "placeholders": [
+      "first_name",
+      "sender_name",
+      "school_line"
+    ],
+    "review_flags": [
+      "size: likely too small or too large"
+    ],
+    "note": "Draft only. Verify the contact, fill the placeholders, and send manually."
+  },
+  {
+    "company_id": 17,
+    "company": "QOCO Systems",
+    "subject": "Question about QOCO Systems",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and QOCO Systems stood out: QOCO sells SaaS software for aviation technical operations and maintenance.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "status": "pending_human_review",
+    "placeholders": [
+      "first_name",
+      "sender_name",
+      "school_line"
+    ],
+    "review_flags": [
+      "location differs from the export: check it is the right company"
+    ],
+    "note": "Draft only. Verify the contact, fill the placeholders, and send manually."
+  },
+  {
+    "company_id": 24,
+    "company": "Milanamos",
+    "subject": "Question about Milanamos",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and Milanamos stood out: Milanamos sells aviation market-intelligence and route-planning software, mainly the PlanetOptim platform.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "status": "pending_human_review",
+    "placeholders": [
+      "first_name",
+      "sender_name",
+      "school_line"
+    ],
+    "review_flags": [],
+    "note": "Draft only. Verify the contact, fill the placeholders, and send manually."
+  },
+  {
+    "company_id": 26,
+    "company": "StorkJet",
+    "subject": "Question about StorkJet",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and StorkJet stood out: StorkJet sells software that analyses airlines' flight data to monitor aircraft performance and fuel efficiency.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "status": "pending_human_review",
+    "placeholders": [
+      "first_name",
+      "sender_name",
+      "school_line"
+    ],
+    "review_flags": [],
+    "note": "Draft only. Verify the contact, fill the placeholders, and send manually."
+  },
+  {
+    "company_id": 30,
+    "company": "MyFAA.com",
+    "subject": "Question about MyFAA.com",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and MyFAA.com stood out: MyFAA.com sells software for aviation compliance.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "status": "pending_human_review",
+    "placeholders": [
+      "first_name",
+      "sender_name",
+      "school_line"
+    ],
+    "review_flags": [],
+    "note": "Draft only. Verify the contact, fill the placeholders, and send manually."
+  },
+  {
+    "company_id": 33,
+    "company": "Guardian Jet",
+    "subject": "Question about Guardian Jet",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and Guardian Jet stood out: Guardian Jet is a business jet brokerage, consulting and asset-management firm.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "status": "pending_human_review",
+    "placeholders": [
+      "first_name",
+      "sender_name",
+      "school_line"
+    ],
+    "review_flags": [],
+    "note": "Draft only. Verify the contact, fill the placeholders, and send manually."
+  }
+]

@@ -1,0 +1,58 @@
+id,company,description,segment,hq,staff_note,screen_label,screen_status
+1,ch-aviation,"Swiss airline & fleet database (fleets, schedules, aircraft ownership) sold by subscription to lessors, OEMs, airlines and consultants.",Aviation data & analytics,Switzerland,,pursue,Call held
+2,PartsBase,"Online marketplace and data platform for aircraft parts, connecting buyers and sellers of spares; subscription-based.",Aviation data & analytics,"Boca Raton, FL",,pursue,Sent
+3,GlobalAir.com,"Long-running general/business aviation portal: aircraft-for-sale listings, airport and FBO directory, fuel prices, news.",Aviation data & analytics,"Louisville, KY",,pursue,Sent
+4,AvBuyer,"Business-aircraft-for-sale listings magazine and website with market analysis; ad-funded.",Valuation title & transactions,UK,owned by larger media group since 2023,pursue,Sent
+5,AIC Title Service,"Oklahoma City aircraft title search, escrow and FAA/International Registry filing for aircraft sales and financings.",Valuation title & transactions,"Oklahoma City, OK",,pursue,Sent
+6,Insured Aircraft Title Service,"Oklahoma City aircraft title, escrow and registration firm (since 1960s); serves lenders, brokers and buyers.",Valuation title & transactions,"Oklahoma City, OK",,pursue,Sent
+7,Aviapages,"Business-aviation charter data platform: aircraft/operator database, charter quote tools and fleet analytics.",Aviation data & analytics,"Dubai, UAE",,pursue,Sent
+8,Plane Finder,"UK real-time flight-tracking app and ADS-B data feed for consumers, airports and businesses.",Aviation data & analytics,UK,,pursue,Sent
+9,AirNav Systems (RadarBox),"Real-time flight-tracking (RadarBox) and ADS-B data sold to airlines, airports and data buyers.",Aviation data & analytics,"Naples, FL",,pursue,Replied - scheduling
+10,iFlightPlanner,"Flight-planning web/app platform for general-aviation pilots (routes, weather, charts); subscription.",Aviation data & analytics,"Ada, OK",,pursue,Sent
+11,AirlineApps,"Software for airline pilots and crews (bidding, scheduling, crew tools) and pilot-hiring platforms.",Aviation tech for airlines & pilots,US,,pursue,Sent
+12,Airline Economics,"Aviation finance publisher: magazine, data, and the major aviation-finance conferences.",Aviation data & analytics,"London, UK",,pursue,Replied - scheduling
+13,mba Aviation,"Aircraft & engine appraisals, asset management and technical advisory for lessors, banks and investors.",Valuation title & transactions,"Arlington, VA",,pursue,Sent
+14,PASSUR Aerospace,"Airport/airline operations data and predictive analytics (ETAs, surface management) from its own radar network.",Aviation data & analytics,"Dallas, TX",,pursue,Sent
+15,GPMS (Foresight MX),"Canadian health and usage monitoring (HUMS) and predictive-maintenance system for helicopters and fixed-wing.",Predictive maintenance & condition monitoring,Canada,,pursue,Sent
+16,Spectro / Jet-Care,"Engine oil analysis and condition-monitoring lab for turbine engines (Jet-Care); recurring per-sample testing.",Predictive maintenance & condition monitoring,"Hanover, NJ",,pursue,Sent
+17,QOCO Systems,"Finnish MRO software: aircraft maintenance data exchange, records digitization and predictive tools for airlines.",Predictive maintenance & condition monitoring,"Fort Myers, FL",,pursue,Replied - call booked
+18,Predictronics,"Predictive-maintenance AI software spun out of Univ. of Cincinnati; mostly industrial, some aerospace.",Predictive maintenance & condition monitoring,"Cincinnati, OH",mostly industrial AI (not aviation); venture investment from strategic investor,pursue,Call held
+19,Aerogility,"UK AI/simulation software for fleet maintenance and readiness planning (defense and commercial operators).",Predictive maintenance & condition monitoring,UK,,pursue,Sent
+20,AviaCost,"Business-aircraft operating-cost data and comparison tools for owners, brokers and flight departments.",Aviation data & analytics,"Milwaukee, WI",founded 2024,pursue,Sent
+21,AircraftPost,"Business-jet market intelligence: transaction prices, fleet and inventory data by subscription.",Aviation data & analytics,US,owned by larger media group since 2025,pursue,Sent
+22,AirInsight.com,"Independent commercial-aerospace research, forecasts and KPI analysis (airlines, OEMs, engines).",Aviation data & analytics,"Baltimore, MD",about 6 staff,pursue,Replied - email only
+23,Visual Approach Analytics,"Aviation data journalism/analytics: dashboards and research on airline and aerospace trends.",Aviation data & analytics,"McKinney, TX",,pursue,Sent
+24,Milanamos,"Swiss route-development and air-market intelligence data for airports and airlines.",Aviation data & analytics,France,about 7 staff,pursue,Call held
+25,Predictive Aviation Analytics Inc.,"Small predictive-analytics firm for aviation maintenance; appears dormant.",Predictive maintenance & condition monitoring,"Albuquerque, NM",founder now a venture investor; company appears dormant,drop,Dropped
+26,StorkJet,"Polish airline fuel-efficiency and aircraft-performance monitoring software (SaaS).",Predictive maintenance & condition monitoring,"Katowice, Poland",about 44 staff,pursue,Sent
+27,Nordic Reliability,"One-person industrial reliability start-up; not aviation.",Predictive maintenance & condition monitoring,US,1-person start-up founded 2026; not aviation,drop,Dropped
+28,Apex Oil Lab,"Independent oil/fluid analysis lab for industrial equipment.",Predictive maintenance & condition monitoring,"Grand Rapids, MI",about 13 staff; industrial not aviation-focused,review,On hold
+29,MRT Laboratories,"Oil, fuel and fluid analysis lab (industrial, transport, power gen).",Predictive maintenance & condition monitoring,"South Houston, TX",industrial not aviation-focused,review,On hold
+30,MyFAA.com,"FAA compliance and training software for aviation businesses.",Valuation title & transactions,"Chicago, IL",about 4 staff,review,On hold
+31,FindAircraft.com,"Aircraft-for-sale listings marketplace (since 1998).",Valuation title & transactions,"Oakland, TN",very small,pursue,Replied - call booked
+32,Jet Advisors,"Bedford, MA business-jet brokerage, appraisal and acquisition advisory; publishes a private-jet price index.",Valuation title & transactions,"Bedford, MA",brokerage/advisory more than data,pursue,Call held
+33,Guardian Jet,"Business-aircraft appraisal, brokerage and transaction/consulting advisory (CT, since 2002).",Valuation title & transactions,"Guilford, CT",about 62 staff,pursue,Sent
+34,CoachAir Aviation Intelligence,"Early-stage SaaS for flight training/pilot data and operations insights.",Aviation data & analytics,"Morris, MN",founded 2022; about 4 staff; no reported revenue,review,On hold
+35,Aviation Data Solutions,"UK provider of airport charges and ground-handling pricing data for operators.",Aviation data & analytics,UK,,pursue,Sent
+36,Aviation Analytics,"Aviation financial analytics consultancy.",Aviation data & analytics,"Tampa, FL",contact data unusable,drop,Dropped
+37,Avint - Aviation Intelligence,"One-person aviation intelligence start-up (2026).",Aviation data & analytics,"Stockholm, Sweden",1-person start-up founded 2026,drop,Dropped
+38,Roche Aviation,"Miami repair/overhaul of aircraft evacuation equipment (life vests, rafts, slides) and rotables.",Safety-equipment repair,"Miami, FL",about 3 staff,pursue,Sent
+39,BF Aerospace,"Fort Lauderdale FAA/EASA Part 145 component repair station plus aircraft parts distribution.",Component repair station,"Fort Lauderdale, FL",about 47 staff,pursue,Sent
+40,Aerosecure Maintenance & Avionics,"Phoenix Part 145 avionics shop: installs, repairs, pitot-static/transponder and autopilot certifications.",Avionics certification,"Phoenix, AZ",about 9 staff,pursue,Call held
+41,Air Sense Avionics,"Portland GA avionics shop: glass-cockpit/ADS-B installs, pitot-static checks, ELT work.",Avionics certification,"Portland, OR",about 3 staff,pursue,Sent
+42,Neubert Aero Corp,"Makes/sells airfield safety products (runway closure markers, barricades) and friction-testing equipment to airports.",Airfield (Part 139) equipment,"Brooksville, FL",product company not service; SDVOSB,pursue,Sent
+43,APEX Waterjetting Global,"Manufactures ultra-high-pressure waterjet equipment used for runway rubber and paint-marking removal.",Airfield (Part 139) equipment,"Palm City, FL",equipment manufacturer,pursue,Sent
+44,Crossroads Drug and Alcohol Testing,"Southern California DOT/non-DOT drug & alcohol testing administrator (TPA), incl. FAA-regulated employers.",Drug & alcohol testing (DOT/FAA),"Duarte, CA",TPA since 2000; about 4 staff,pursue,Sent
+45,Forensic Drug & Alcohol Testing,"Virginia drug & alcohol testing TPA: DOT consortium management, mobile collection, MRO coordination.",Drug & alcohol testing (DOT/FAA),"Chantilly, VA",about 15 staff,pursue,Sent
+46,DrugForce Screening,"North Carolina workplace drug & alcohol testing (DOT and non-DOT) and collection services.",Drug & alcohol testing (DOT/FAA),"Shelby, NC",multi-industry,pursue,Sent
+47,American Drug Testing,"South Carolina drug & alcohol testing, DOT consortium for small employers, background checks.",Drug & alcohol testing (DOT/FAA),"Walterboro/Charleston, SC",owner since 2022,pursue,Sent
+48,"TSS, Inc. (The Safety Specialists)","Ketchikan, AK DOT drug & alcohol consortium/TPA plus workplace safety training.",Drug & alcohol testing (DOT/FAA),"Ketchikan, AK",Alaska aviation/marine,pursue,Sent
+49,Hayes Instrument Service,"Billerica, MA ISO 17025 calibration and repair of electronic test equipment.",Calibration (adjacent),"Billerica, MA",general electronics calibration not aviation-specific,review,On hold
+50,Tra-Cal,"Maryland ISO 17025 RF/microwave and electronic test-equipment calibration lab.",Calibration (adjacent),"Gaithersburg, MD",not aviation-specific,review,On hold
+51,Patron Compliance Solutions,"Florida DOT/FMCSA compliance consulting for trucking fleets (testing consortium, audits).",Drug & alcohol testing (DOT/FAA),"Fort Myers, FL",trucking/FMCSA-focused not aviation; founded 2024,review,On hold
+52,Heartland Oxygen Systems,"Kansas maker of oxygen/ozone generators for water treatment; not aviation.",,"Overland Park, KS",not aviation,drop,Dropped
+53,Aviation Resource Management,"New Jersey (Teterboro) charter operator and aircraft management company.",,"Franklin Lakes, NJ",charter/aircraft management operator,drop,Dropped
+54,Heritage Aviation Advisors,"One-person private-jet charter advisory.",,"Los Angeles, CA",1-person charter advisor,drop,Dropped
+55,Clipper Aviation,"Van Nuys flight school, charter and aircraft management.",,"Los Angeles, CA",flight school/charter operator,drop,Dropped
+56,NexAir Avionics,"Plymouth, MA avionics shop (FAA repair station, ~10 staff, 15k sq ft): panel upgrades, repairs/certs, RVSM, restorations; Cirrus, Bonanza, turboprops, helicopters.",Avionics certification,"Plymouth, MA",about 10 staff; founded 2007,pursue,Drafted
+57,Flite Instruments & Avionics,"Mesa, AZ FAA Part 145 repair station and avionics dealer.",Avionics certification,"Mesa, AZ",,pursue,Drafted

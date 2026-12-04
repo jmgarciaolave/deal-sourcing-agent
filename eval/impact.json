@@ -1,0 +1,49 @@
+{
+  "n": 57,
+  "read_by_searcher": 49,
+  "skimmed_drops": 8,
+  "silent_misses": [],
+  "unstable_decisions": 11,
+  "unstable_companies": [
+    "AvBuyer",
+    "iFlightPlanner",
+    "AviaCost",
+    "MRT Laboratories",
+    "Jet Advisors",
+    "Avint - Aviation Intelligence",
+    "Aerosecure Maintenance & Avionics",
+    "Air Sense Avionics",
+    "APEX Waterjetting Global",
+    "American Drug Testing",
+    "Heritage Aviation Advisors"
+  ],
+  "mean_score_spread": 2.9,
+  "agent_unattended_minutes": 36.8,
+  "mean_agent_seconds_per_company": 38.7,
+  "cost_usd": {
+    "research": 1.68,
+    "scoring_3_runs": 0.6,
+    "total": 2.28,
+    "per_company": 0.04
+  },
+  "scenarios": [
+    {
+      "manual_min_per_company": 10,
+      "manual_hours": 9.5,
+      "agent_hours": 2.8,
+      "saved_pct": 71
+    },
+    {
+      "manual_min_per_company": 20,
+      "manual_hours": 19.0,
+      "agent_hours": 5.5,
+      "saved_pct": 71
+    },
+    {
+      "manual_min_per_company": 30,
+      "manual_hours": 28.5,
+      "agent_hours": 8.2,
+      "saved_pct": 71
+    }
+  ]
+}

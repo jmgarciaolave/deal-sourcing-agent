@@ -1,0 +1,32 @@
+{
+  "Always pursue (no filter)": {
+    "good_kept": 42,
+    "good_total": 42,
+    "good_cut_to_review": 0,
+    "good_cut_to_drop": 0,
+    "nonfits_caught": 0,
+    "nonfits_total": 15,
+    "binary_accuracy": 0.737,
+    "balanced_accuracy": 0.5
+  },
+  "Keyword rules on the researched profiles": {
+    "good_kept": 39,
+    "good_total": 42,
+    "good_cut_to_review": 0,
+    "good_cut_to_drop": 3,
+    "nonfits_caught": 6,
+    "nonfits_total": 15,
+    "binary_accuracy": 0.789,
+    "balanced_accuracy": 0.664
+  },
+  "Research agent (Claude, majority of 3)": {
+    "good_kept": 37,
+    "good_total": 42,
+    "good_cut_to_review": 4,
+    "good_cut_to_drop": 1,
+    "nonfits_caught": 11,
+    "nonfits_total": 15,
+    "binary_accuracy": 0.842,
+    "balanced_accuracy": 0.807
+  }
+}

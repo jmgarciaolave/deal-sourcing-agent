@@ -1,0 +1,180 @@
+{
+  "runs": 3,
+  "per_run": [
+    {
+      "n": 57,
+      "accuracy_3class": 0.86,
+      "confusion": {
+        "pursue": {
+          "pursue": 39,
+          "review": 2,
+          "drop": 1
+        },
+        "review": {
+          "pursue": 1,
+          "review": 3,
+          "drop": 3
+        },
+        "drop": {
+          "pursue": 1,
+          "review": 0,
+          "drop": 7
+        }
+      },
+      "exclude_precision": 0.812,
+      "exclude_recall": 0.867,
+      "wrongly_excluded_pursue": 3,
+      "missed_exclusions": 2
+    },
+    {
+      "n": 57,
+      "accuracy_3class": 0.842,
+      "confusion": {
+        "pursue": {
+          "pursue": 38,
+          "review": 2,
+          "drop": 2
+        },
+        "review": {
+          "pursue": 1,
+          "review": 3,
+          "drop": 3
+        },
+        "drop": {
+          "pursue": 1,
+          "review": 0,
+          "drop": 7
+        }
+      },
+      "exclude_precision": 0.765,
+      "exclude_recall": 0.867,
+      "wrongly_excluded_pursue": 4,
+      "missed_exclusions": 2
+    },
+    {
+      "n": 57,
+      "accuracy_3class": 0.842,
+      "confusion": {
+        "pursue": {
+          "pursue": 37,
+          "review": 3,
+          "drop": 2
+        },
+        "review": {
+          "pursue": 1,
+          "review": 4,
+          "drop": 2
+        },
+        "drop": {
+          "pursue": 1,
+          "review": 0,
+          "drop": 7
+        }
+      },
+      "exclude_precision": 0.722,
+      "exclude_recall": 0.867,
+      "wrongly_excluded_pursue": 5,
+      "missed_exclusions": 2
+    }
+  ],
+  "majority_vote": {
+    "n": 57,
+    "accuracy_3class": 0.842,
+    "confusion": {
+      "pursue": {
+        "pursue": 38,
+        "review": 3,
+        "drop": 1
+      },
+      "review": {
+        "pursue": 1,
+        "review": 3,
+        "drop": 3
+      },
+      "drop": {
+        "pursue": 1,
+        "review": 0,
+        "drop": 7
+      }
+    },
+    "exclude_precision": 0.765,
+    "exclude_recall": 0.867,
+    "wrongly_excluded_pursue": 4,
+    "missed_exclusions": 2
+  },
+  "companies_with_changing_decision": 5,
+  "unstable": [
+    {
+      "company": "AvBuyer",
+      "searcher": "pursue",
+      "decisions": [
+        "pursue",
+        "review",
+        "review"
+      ],
+      "scores": [
+        61.0,
+        58.0,
+        58.0
+      ]
+    },
+    {
+      "company": "Visual Approach Analytics",
+      "searcher": "pursue",
+      "decisions": [
+        "review",
+        "pursue",
+        "review"
+      ],
+      "scores": [
+        58.0,
+        61.0,
+        58.0
+      ]
+    },
+    {
+      "company": "Apex Oil Lab",
+      "searcher": "review",
+      "decisions": [
+        "drop",
+        "drop",
+        "review"
+      ],
+      "scores": [
+        53.0,
+        53.0,
+        59.0
+      ]
+    },
+    {
+      "company": "Aerosecure Maintenance & Avionics",
+      "searcher": "pursue",
+      "decisions": [
+        "pursue",
+        "pursue",
+        "drop"
+      ],
+      "scores": [
+        60.0,
+        60.0,
+        69.0
+      ]
+    },
+    {
+      "company": "Flite Instruments & Avionics",
+      "searcher": "pursue",
+      "decisions": [
+        "pursue",
+        "drop",
+        "pursue"
+      ],
+      "scores": [
+        60.0,
+        58.0,
+        60.0
+      ]
+    }
+  ],
+  "mean_score_spread": 1.6,
+  "max_score_spread": 9.0
+}

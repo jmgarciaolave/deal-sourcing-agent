@@ -1,0 +1,58 @@
+rank,company,decision,score,hard_fail,flags,aviation_relevance,recurring_revenue,size_fit,independence,asset_light
+1,ch-aviation,pursue,94.0,,,5.0,5.0,3.0,5.0,5.0
+2,AIC Title Service,pursue,87.0,,,5.0,3.0,5.0,4.0,5.0
+3,Insured Aircraft Title Service,pursue,87.0,,,5.0,3.0,5.0,4.0,5.0
+4,StorkJet,pursue,87.0,,,5.0,3.0,4.0,5.0,5.0
+5,PASSUR Aerospace,pursue,86.0,,location differs from the export: check it is the right company,5.0,4.0,5.0,3.0,4.0
+6,mba Aviation,pursue,84.0,,,5.0,3.0,5.0,3.0,5.0
+7,QOCO Systems,pursue,83.0,,location differs from the export: check it is the right company,5.0,4.0,3.0,3.0,5.0
+8,AirNav Systems (RadarBox),pursue,81.0,,,5.0,3.0,4.0,4.0,4.0
+9,MyFAA.com,pursue,81.0,,,5.0,3.0,3.0,4.0,5.0
+10,PartsBase,pursue,80.0,,size: likely too small or too large,5.0,4.0,1.0,4.0,5.0
+11,Spectro / Jet-Care,pursue,80.0,,size: likely too small or too large,5.0,4.0,2.0,5.0,3.0
+12,Guardian Jet,pursue,79.0,,,4.0,2.0,5.0,5.0,5.0
+13,GlobalAir.com,pursue,78.0,,,4.0,3.0,3.0,5.0,5.0
+14,Milanamos,pursue,78.0,,,4.0,3.0,4.0,4.0,5.0
+15,AirlineApps,pursue,77.0,,,3.0,4.0,5.0,3.0,5.0
+16,Aviapages,pursue,77.0,,,4.0,4.0,3.0,3.0,5.0
+17,Forensic Drug & Alcohol Testing,pursue,77.0,,,3.0,4.0,4.0,4.0,5.0
+18,Aerogility,pursue,75.0,,,4.0,3.0,4.0,3.0,5.0
+19,AirInsight.com,pursue,75.0,,size: likely too small or too large,4.0,3.0,2.0,5.0,5.0
+20,"TSS, Inc. (The Safety Specialists)",pursue,74.0,,,2.0,4.0,4.0,5.0,5.0
+21,Neubert Aero Corp,pursue,73.0,,business model: manufacturing/equipment; location differs from the export: check it is the right company,5.0,2.0,4.0,5.0,2.0
+22,Aviation Data Solutions,pursue,72.0,,,4.0,3.0,3.0,3.0,5.0
+23,GPMS (Foresight MX),pursue,72.0,,ownership: check for parent/investor before outreach; location differs from the export: check it is the right company,5.0,3.0,4.0,2.0,3.0
+24,Visual Approach Analytics,pursue,72.0,,size: likely too small or too large,4.0,3.0,1.0,5.0,5.0
+25,AircraftPost,pursue,70.0,,ownership: check for parent/investor before outreach; size: likely too small or too large,4.0,5.0,1.0,1.0,5.0
+26,BF Aerospace,pursue,70.0,,business model: manufacturing/equipment,5.0,2.0,4.0,4.0,2.0
+27,iFlightPlanner,pursue,66.0,,size: likely too small or too large; location differs from the export: check it is the right company,3.0,3.0,1.0,5.0,5.0
+28,Hayes Instrument Service,pursue,65.0,,,2.0,4.0,4.0,4.0,3.0
+29,Airline Economics,pursue,64.0,,location differs from the export: check it is the right company,4.0,2.0,3.0,3.0,4.0
+30,FindAircraft.com,pursue,63.0,,size: likely too small or too large,3.0,3.0,1.0,4.0,5.0
+31,Predictronics,pursue,63.0,,,2.0,3.0,4.0,3.0,5.0
+32,Tra-Cal,pursue,63.0,,,2.0,3.0,4.0,5.0,3.0
+33,Crossroads Drug and Alcohol Testing,pursue,62.0,,,2.0,4.0,3.0,3.0,4.0
+34,Roche Aviation,pursue,62.0,,size: likely too small or too large,5.0,1.0,1.0,5.0,3.0
+35,AvBuyer,pursue,61.0,,ownership: check for parent/investor before outreach,4.0,2.0,3.0,1.0,5.0
+36,AviaCost,pursue,60.0,,,3.0,3.0,3.0,3.0,3.0
+37,DrugForce Screening,pursue,60.0,,,3.0,3.0,3.0,3.0,3.0
+38,Flite Instruments & Avionics,pursue,60.0,,,3.0,3.0,3.0,3.0,3.0
+39,NexAir Avionics,pursue,60.0,,,3.0,3.0,3.0,3.0,3.0
+40,Plane Finder,pursue,60.0,,size: likely too small or too large,3.0,3.0,1.0,4.0,4.0
+41,Predictive Aviation Analytics Inc.,pursue,60.0,,,3.0,3.0,3.0,3.0,3.0
+42,American Drug Testing,review,59.0,,,1.0,4.0,3.0,3.0,5.0
+43,Jet Advisors,review,56.0,,size: likely too small or too large,3.0,1.0,1.0,5.0,5.0
+44,Air Sense Avionics,review,50.0,,size: likely too small or too large; location differs from the export: check it is the right company,3.0,1.0,1.0,5.0,3.0
+45,APEX Waterjetting Global,review,40.0,,business model: manufacturing/equipment,1.0,2.0,4.0,3.0,1.0
+46,Aviation Analytics,drop,78.0,"Early-stage and likely one-person: founded 2024, site describes a single founder, no staff found.",size: likely too small or too large; location differs from the export: check it is the right company,5.0,3.0,1.0,5.0,5.0
+47,CoachAir Aviation Intelligence,drop,75.0,"Early-stage: controlled alpha testing with about 12 early adopters, no confirmed paid deployment",size: likely too small or too large,5.0,3.0,1.0,4.0,5.0
+48,Avint - Aviation Intelligence,drop,69.0,"Early-stage startup: 1-10 employees, tiny seed round in Mar 2026, unproven maturity",size: likely too small or too large,4.0,3.0,1.0,4.0,5.0
+49,Aviation Resource Management,drop,66.0,"Operator business: runs private jet charter and aircraft management under its own FAA Part 135 certificate, which the thesis excludes.",business model: manufacturing/equipment,3.0,3.0,4.0,5.0,2.0
+50,MRT Laboratories,drop,59.0,not aviation-related,,1.0,4.0,3.0,5.0,3.0
+51,Clipper Aviation,drop,56.0,Operator business: runs Part 135 private charter flights and an MRO (Part 145 repair station).,business model: manufacturing/equipment,4.0,1.0,4.0,4.0,1.0
+52,Patron Compliance Solutions,drop,56.0,Not aviation-related: serves FMCSA-regulated trucking/motor carriers with no aviation customers.,size: likely too small or too large; location differs from the export: check it is the right company,0.0,4.0,2.0,5.0,5.0
+53,Heritage Aviation Advisors,drop,55.0,"Early-stage: founded 2024 with only 2-10 employees, so not a mature search-fund-sized business.",size: likely too small or too large,2.0,2.0,1.0,5.0,5.0
+54,Aerosecure Maintenance & Avionics,drop,52.0,"Operator-type MRO/repair station business; thesis buys service/data providers, not MROs themselves.",business model: manufacturing/equipment; location differs from the export: check it is the right company,3.0,2.0,3.0,3.0,2.0
+55,Apex Oil Lab,drop,48.0,"Not aviation-related: customers are industrial, automotive, marine, mining and other non-aviation markets.",,0.0,3.0,3.0,5.0,3.0
+56,Nordic Reliability,drop,39.0,"Not aviation-related (no aviation customers; sells to power, industrial and data-center users) and appears early-stage (founded 2026).",size: likely too small or too large,0.0,3.0,1.0,3.0,4.0
+57,Heartland Oxygen Systems,drop,20.0,"Not aviation-related: veterinary, wastewater and water-treatment equipment manufacturer with no aviation customers.",size: likely too small or too large; business model: manufacturing/equipment,0.0,1.0,1.0,3.0,1.0

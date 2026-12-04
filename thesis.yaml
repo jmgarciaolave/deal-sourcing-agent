@@ -1,0 +1,35 @@
+# Acquisition thesis for the screening agent.
+# Edit this file to point the same agent at a different niche.
+name: Aviation services - recurring, regulation-driven B2B services and data for MROs and operators
+summary: >
+  Owner-led, asset-light businesses that sell recurring or regulation-driven
+  services/data to aviation maintenance shops (MROs), operators, lessors and
+  airports. We buy service/data providers, not operators or MROs themselves.
+
+hard_filters:
+  # Any match -> auto "drop" with the reason shown to the human reviewer.
+  not_aviation: 'not aviation|mostly industrial|not aviation-(focused|specific)|trucking|fmcsa'
+  too_early_or_tiny: 'one-person|1-person|dormant|early-stage|no reported revenue'
+  operator_business: 'charter operator|flight school|aircraft management company|aircraft management'
+
+criteria:
+  aviation_relevance:
+    weight: 0.30
+    question: Does it sell into aviation (MROs, operators, lessors, airports) or an FAA/DOT-regulated aviation workflow?
+  recurring_revenue:
+    weight: 0.25
+    question: Is revenue recurring or compliance-driven (subscriptions, per-sample testing, mandated services)?
+  size_fit:
+    weight: 0.15
+    question: Roughly 10-60 staff and a mature business (search-fund sized, not a one-person shop or a large group)?
+  independence:
+    weight: 0.15
+    question: Independent and owner-led (not owned by a larger group or heavily venture-backed)?
+  asset_light:
+    weight: 0.15
+    question: Software, data or services rather than manufacturing or heavy equipment?
+
+decision:
+  # Weighted score is 0-100. Thresholds are set a priori and not tuned to labels.
+  pursue_at_or_above: 60
+  drop_below: 40

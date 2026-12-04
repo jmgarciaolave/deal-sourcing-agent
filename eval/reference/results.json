@@ -1,0 +1,533 @@
+{
+  "results": {
+    "label_counts": {
+      "pursue": 42,
+      "drop": 8,
+      "review": 7
+    },
+    "systems": {
+      "always_pursue (majority baseline)": {
+        "n": 57,
+        "accuracy_3class": 0.737,
+        "confusion": {
+          "pursue": {
+            "pursue": 42,
+            "review": 0,
+            "drop": 0
+          },
+          "review": {
+            "pursue": 7,
+            "review": 0,
+            "drop": 0
+          },
+          "drop": {
+            "pursue": 8,
+            "review": 0,
+            "drop": 0
+          }
+        },
+        "exclude_precision": null,
+        "exclude_recall": 0.0,
+        "wrongly_excluded_pursue": 0,
+        "missed_exclusions": 15
+      },
+      "aviation_keyword_rule (business-rule baseline)": {
+        "n": 57,
+        "accuracy_3class": 0.719,
+        "confusion": {
+          "pursue": {
+            "pursue": 41,
+            "review": 0,
+            "drop": 1
+          },
+          "review": {
+            "pursue": 7,
+            "review": 0,
+            "drop": 0
+          },
+          "drop": {
+            "pursue": 8,
+            "review": 0,
+            "drop": 0
+          }
+        },
+        "exclude_precision": 0.0,
+        "exclude_recall": 0.0,
+        "wrongly_excluded_pursue": 1,
+        "missed_exclusions": 15
+      },
+      "rules_scorer (notes withheld - headline)": {
+        "n": 57,
+        "accuracy_3class": 0.754,
+        "confusion": {
+          "pursue": {
+            "pursue": 36,
+            "review": 4,
+            "drop": 2
+          },
+          "review": {
+            "pursue": 1,
+            "review": 0,
+            "drop": 6
+          },
+          "drop": {
+            "pursue": 1,
+            "review": 0,
+            "drop": 7
+          }
+        },
+        "exclude_precision": 0.684,
+        "exclude_recall": 0.867,
+        "wrongly_excluded_pursue": 6,
+        "missed_exclusions": 2
+      },
+      "rules_scorer (with notes - leaky upper bound)": {
+        "n": 57,
+        "accuracy_3class": 0.754,
+        "confusion": {
+          "pursue": {
+            "pursue": 36,
+            "review": 4,
+            "drop": 2
+          },
+          "review": {
+            "pursue": 1,
+            "review": 0,
+            "drop": 6
+          },
+          "drop": {
+            "pursue": 1,
+            "review": 0,
+            "drop": 7
+          }
+        },
+        "exclude_precision": 0.684,
+        "exclude_recall": 0.867,
+        "wrongly_excluded_pursue": 6,
+        "missed_exclusions": 2
+      },
+      "claude_scorer (notes withheld - headline)": {
+        "n": 57,
+        "accuracy_3class": 0.86,
+        "confusion": {
+          "pursue": {
+            "pursue": 39,
+            "review": 2,
+            "drop": 1
+          },
+          "review": {
+            "pursue": 1,
+            "review": 3,
+            "drop": 3
+          },
+          "drop": {
+            "pursue": 1,
+            "review": 0,
+            "drop": 7
+          }
+        },
+        "exclude_precision": 0.812,
+        "exclude_recall": 0.867,
+        "wrongly_excluded_pursue": 3,
+        "missed_exclusions": 2
+      },
+      "claude_scorer (with notes - leaky upper bound)": {
+        "n": 57,
+        "accuracy_3class": 0.737,
+        "confusion": {
+          "pursue": {
+            "pursue": 35,
+            "review": 5,
+            "drop": 2
+          },
+          "review": {
+            "pursue": 1,
+            "review": 0,
+            "drop": 6
+          },
+          "drop": {
+            "pursue": 1,
+            "review": 0,
+            "drop": 7
+          }
+        },
+        "exclude_precision": 0.65,
+        "exclude_recall": 0.867,
+        "wrongly_excluded_pursue": 7,
+        "missed_exclusions": 2
+      }
+    },
+    "impact_assumption": {
+      "manual_minutes_per_company (ASSUMPTION - replace with your own)": 20,
+      "companies_screened": 57,
+      "manual_hours_equivalent": 19.0
+    }
+  },
+  "errors": {
+    "rules_scorer (notes withheld - headline)": [
+      {
+        "company": "AvBuyer",
+        "truth": "pursue",
+        "pred": "review",
+        "score": 59.0,
+        "hard_fail": null
+      },
+      {
+        "company": "mba Aviation",
+        "truth": "pursue",
+        "pred": "review",
+        "score": 59.0,
+        "hard_fail": null
+      },
+      {
+        "company": "Predictronics",
+        "truth": "pursue",
+        "pred": "drop",
+        "score": 69.0,
+        "hard_fail": "not_aviation: matched 'mostly industrial'"
+      },
+      {
+        "company": "Aerogility",
+        "truth": "pursue",
+        "pred": "drop",
+        "score": 57.0,
+        "hard_fail": "not_aviation: no aviation terms found"
+      },
+      {
+        "company": "Apex Oil Lab",
+        "truth": "review",
+        "pred": "drop",
+        "score": 52.5,
+        "hard_fail": "not_aviation: no aviation terms found"
+      },
+      {
+        "company": "MRT Laboratories",
+        "truth": "review",
+        "pred": "drop",
+        "score": 52.5,
+        "hard_fail": "not_aviation: no aviation terms found"
+      },
+      {
+        "company": "MyFAA.com",
+        "truth": "review",
+        "pred": "pursue",
+        "score": 75.0,
+        "hard_fail": null
+      },
+      {
+        "company": "FindAircraft.com",
+        "truth": "pursue",
+        "pred": "review",
+        "score": 59.0,
+        "hard_fail": null
+      },
+      {
+        "company": "Guardian Jet",
+        "truth": "pursue",
+        "pred": "review",
+        "score": 59.0,
+        "hard_fail": null
+      },
+      {
+        "company": "CoachAir Aviation Intelligence",
+        "truth": "review",
+        "pred": "drop",
+        "score": 81.0,
+        "hard_fail": "too_early_or_tiny: matched 'Early-stage'"
+      },
+      {
+        "company": "Aviation Analytics",
+        "truth": "drop",
+        "pred": "pursue",
+        "score": 81.0,
+        "hard_fail": null
+      },
+      {
+        "company": "Hayes Instrument Service",
+        "truth": "review",
+        "pred": "drop",
+        "score": 52.5,
+        "hard_fail": "not_aviation: no aviation terms found"
+      },
+      {
+        "company": "Tra-Cal",
+        "truth": "review",
+        "pred": "drop",
+        "score": 52.5,
+        "hard_fail": "not_aviation: no aviation terms found"
+      },
+      {
+        "company": "Patron Compliance Solutions",
+        "truth": "review",
+        "pred": "drop",
+        "score": 69.0,
+        "hard_fail": "not_aviation: matched 'FMCSA'"
+      }
+    ],
+    "rules_scorer (with notes - leaky upper bound)": [
+      {
+        "company": "AvBuyer",
+        "truth": "pursue",
+        "pred": "review",
+        "score": 48.5,
+        "hard_fail": null
+      },
+      {
+        "company": "mba Aviation",
+        "truth": "pursue",
+        "pred": "review",
+        "score": 59.0,
+        "hard_fail": null
+      },
+      {
+        "company": "Predictronics",
+        "truth": "pursue",
+        "pred": "drop",
+        "score": 75.0,
+        "hard_fail": "not_aviation: matched 'mostly industrial'"
+      },
+      {
+        "company": "Aerogility",
+        "truth": "pursue",
+        "pred": "drop",
+        "score": 57.0,
+        "hard_fail": "not_aviation: no aviation terms found"
+      },
+      {
+        "company": "Apex Oil Lab",
+        "truth": "review",
+        "pred": "drop",
+        "score": 70.5,
+        "hard_fail": "not_aviation: matched 'not aviation'"
+      },
+      {
+        "company": "MRT Laboratories",
+        "truth": "review",
+        "pred": "drop",
+        "score": 64.5,
+        "hard_fail": "not_aviation: matched 'not aviation'"
+      },
+      {
+        "company": "MyFAA.com",
+        "truth": "review",
+        "pred": "pursue",
+        "score": 76.5,
+        "hard_fail": null
+      },
+      {
+        "company": "FindAircraft.com",
+        "truth": "pursue",
+        "pred": "review",
+        "score": 59.0,
+        "hard_fail": null
+      },
+      {
+        "company": "Guardian Jet",
+        "truth": "pursue",
+        "pred": "review",
+        "score": 56.0,
+        "hard_fail": null
+      },
+      {
+        "company": "CoachAir Aviation Intelligence",
+        "truth": "review",
+        "pred": "drop",
+        "score": 76.5,
+        "hard_fail": "too_early_or_tiny: matched 'Early-stage'"
+      },
+      {
+        "company": "Aviation Analytics",
+        "truth": "drop",
+        "pred": "pursue",
+        "score": 81.0,
+        "hard_fail": null
+      },
+      {
+        "company": "Hayes Instrument Service",
+        "truth": "review",
+        "pred": "drop",
+        "score": 64.5,
+        "hard_fail": "not_aviation: matched 'not aviation'"
+      },
+      {
+        "company": "Tra-Cal",
+        "truth": "review",
+        "pred": "drop",
+        "score": 64.5,
+        "hard_fail": "not_aviation: matched 'not aviation'"
+      },
+      {
+        "company": "Patron Compliance Solutions",
+        "truth": "review",
+        "pred": "drop",
+        "score": 76.5,
+        "hard_fail": "not_aviation: matched 'FMCSA'"
+      }
+    ],
+    "claude_scorer (notes withheld - headline)": [
+      {
+        "company": "Visual Approach Analytics",
+        "truth": "pursue",
+        "pred": "review",
+        "score": 58.0,
+        "hard_fail": null
+      },
+      {
+        "company": "Apex Oil Lab",
+        "truth": "review",
+        "pred": "drop",
+        "score": 53.0,
+        "hard_fail": "Not aviation-related: described as serving industrial equipment with no stated aviation customers or workflow"
+      },
+      {
+        "company": "MyFAA.com",
+        "truth": "review",
+        "pred": "pursue",
+        "score": 83.0,
+        "hard_fail": null
+      },
+      {
+        "company": "CoachAir Aviation Intelligence",
+        "truth": "review",
+        "pred": "drop",
+        "score": 65.0,
+        "hard_fail": "Early-stage company, per its description, so not a mature search-fund target."
+      },
+      {
+        "company": "Aviation Analytics",
+        "truth": "drop",
+        "pred": "pursue",
+        "score": 67.0,
+        "hard_fail": null
+      },
+      {
+        "company": "BF Aerospace",
+        "truth": "pursue",
+        "pred": "drop",
+        "score": 58.0,
+        "hard_fail": "Part 145 component repair station is an MRO itself, which the thesis excludes (we buy service/data providers, not MROs)."
+      },
+      {
+        "company": "APEX Waterjetting Global",
+        "truth": "pursue",
+        "pred": "review",
+        "score": 50.0,
+        "hard_fail": null
+      },
+      {
+        "company": "Patron Compliance Solutions",
+        "truth": "review",
+        "pred": "drop",
+        "score": 56.0,
+        "hard_fail": "Not aviation-related: described as trucking fleet DOT/FMCSA compliance, with no evidence of aviation customers."
+      }
+    ],
+    "claude_scorer (with notes - leaky upper bound)": [
+      {
+        "company": "AvBuyer",
+        "truth": "pursue",
+        "pred": "review",
+        "score": 55.0,
+        "hard_fail": null
+      },
+      {
+        "company": "Predictronics",
+        "truth": "pursue",
+        "pred": "review",
+        "score": 57.0,
+        "hard_fail": null
+      },
+      {
+        "company": "AviaCost",
+        "truth": "pursue",
+        "pred": "drop",
+        "score": 66.0,
+        "hard_fail": "Early-stage: founded in 2024, not a mature business"
+      },
+      {
+        "company": "Visual Approach Analytics",
+        "truth": "pursue",
+        "pred": "review",
+        "score": 58.0,
+        "hard_fail": null
+      },
+      {
+        "company": "Apex Oil Lab",
+        "truth": "review",
+        "pred": "drop",
+        "score": 53.0,
+        "hard_fail": "Not aviation-related: industrial equipment oil analysis, not focused on aviation."
+      },
+      {
+        "company": "MRT Laboratories",
+        "truth": "review",
+        "pred": "drop",
+        "score": 53.0,
+        "hard_fail": "not aviation-related"
+      },
+      {
+        "company": "MyFAA.com",
+        "truth": "review",
+        "pred": "pursue",
+        "score": 77.0,
+        "hard_fail": null
+      },
+      {
+        "company": "Jet Advisors",
+        "truth": "pursue",
+        "pred": "review",
+        "score": 59.0,
+        "hard_fail": null
+      },
+      {
+        "company": "CoachAir Aviation Intelligence",
+        "truth": "review",
+        "pred": "drop",
+        "score": 57.0,
+        "hard_fail": "Early-stage company (founded 2022, ~4 staff, no reported revenue), outside the mature search-fund target."
+      },
+      {
+        "company": "Aviation Analytics",
+        "truth": "drop",
+        "pred": "pursue",
+        "score": 67.0,
+        "hard_fail": null
+      },
+      {
+        "company": "Aerosecure Maintenance & Avionics",
+        "truth": "pursue",
+        "pred": "drop",
+        "score": 60.0,
+        "hard_fail": "Is itself a Part 145 MRO/repair station; thesis excludes buying MROs, only service/data providers to them."
+      },
+      {
+        "company": "APEX Waterjetting Global",
+        "truth": "pursue",
+        "pred": "review",
+        "score": 50.0,
+        "hard_fail": null
+      },
+      {
+        "company": "Hayes Instrument Service",
+        "truth": "review",
+        "pred": "drop",
+        "score": 53.0,
+        "hard_fail": "Not aviation-related: general electronics calibration, not aviation-specific"
+      },
+      {
+        "company": "Tra-Cal",
+        "truth": "review",
+        "pred": "drop",
+        "score": 50.0,
+        "hard_fail": "not aviation-related"
+      },
+      {
+        "company": "Patron Compliance Solutions",
+        "truth": "review",
+        "pred": "drop",
+        "score": 53.0,
+        "hard_fail": "Not aviation-related (trucking/FMCSA-focused) and early-stage (founded 2024)."
+      }
+    ]
+  }
+}

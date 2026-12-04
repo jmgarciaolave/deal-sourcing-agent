@@ -1,0 +1,5 @@
+pyyaml
+pytest
+openai    # client for MIT Parley (OpenAI-compatible gateway to Claude)
+ddgs      # free web search used by the research agent's web_search tool
+# anthropic   # optional: set ANTHROPIC_API_KEY to call Claude directly instead of Parley

@@ -1,0 +1,2452 @@
+{
+  "summary": {
+    "n": 57,
+    "found_on_web": 57,
+    "research_failures": [],
+    "research_based": {
+      "n": 57,
+      "accuracy_3class": 0.772,
+      "confusion": {
+        "pursue": {
+          "pursue": 37,
+          "review": 4,
+          "drop": 1
+        },
+        "review": {
+          "pursue": 3,
+          "review": 0,
+          "drop": 4
+        },
+        "drop": {
+          "pursue": 1,
+          "review": 0,
+          "drop": 7
+        }
+      },
+      "exclude_precision": 0.688,
+      "exclude_recall": 0.733,
+      "wrongly_excluded_pursue": 5,
+      "missed_exclusions": 4
+    },
+    "description_based": {
+      "n": 57,
+      "accuracy_3class": 0.842,
+      "confusion": {
+        "pursue": {
+          "pursue": 38,
+          "review": 3,
+          "drop": 1
+        },
+        "review": {
+          "pursue": 1,
+          "review": 3,
+          "drop": 3
+        },
+        "drop": {
+          "pursue": 1,
+          "review": 0,
+          "drop": 7
+        }
+      },
+      "exclude_precision": 0.765,
+      "exclude_recall": 0.867,
+      "wrongly_excluded_pursue": 4,
+      "missed_exclusions": 2
+    },
+    "mean_seconds": 38.7,
+    "mean_tool_calls": 5.4,
+    "research_cost_estimate_usd": {
+      "companies_measured": 57,
+      "total": 1.68,
+      "per_company": 0.03,
+      "method": "characters sent and received / 4, at list price"
+    }
+  },
+  "companies": [
+    {
+      "company": "ch-aviation",
+      "hq": "Switzerland",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        94.0,
+        94.0,
+        94.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 40.8,
+      "n_tool_calls": 4,
+      "chars": {
+        "in": 27047,
+        "out": 1687,
+        "model_calls": 3
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company's own site and LinkedIn describe ch-aviation GmbH, an aviation data provider founded in Chur in 1998. LinkedIn lists its headquarters in Stansstad, Nidwalden, Switzerland.",
+        "website": "https://www.ch-aviation.com",
+        "what_it_does": "ch-aviation sells aviation intelligence: databases and news on airline and business-jet operators, aircraft, airports, schedules, operator contacts and airframe MRO. It sells through subscriptions and raw data feeds (data-as-a-service). Customers are aviation industry firms, and it says it has more than 800 of them.",
+        "customers_in_aviation": "yes - its customers are airline-industry companies, and the company says many of the industry's best-known firms use its data",
+        "business_model": "data and software (data-as-a-service and subscription platform, plus news and consulting)",
+        "revenue_type": "subscription",
+        "employees": "LinkedIn shows 73 employees listed on the platform, in the 51-200 size band. Staff are spread across Europe, the Americas, Asia, Africa and Australia.",
+        "founded": "1998",
+        "ownership": "independent/owner-led (LinkedIn says it is privately held and managed by three aviation professionals; a founder is listed as owner and president)",
+        "sources": [
+          "https://www.ch-aviation.com/about",
+          "https://www.linkedin.com/company/ch-aviation",
+          "https://in.linkedin.com/company/ch-aviation"
+        ]
+      }
+    },
+    {
+      "company": "PartsBase",
+      "hq": "Boca Raton, FL",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        80.0,
+        75.0,
+        80.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "size: likely too small or too large"
+      ],
+      "found": true,
+      "seconds": 31.1,
+      "n_tool_calls": 6,
+      "chars": {
+        "in": 64204,
+        "out": 2228,
+        "model_calls": 5
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The PartsBase aviation parts marketplace site and the EverybodyWiki page both say it is headquartered in Boca Raton. LinkedIn lists the address as Deerfield Beach, FL, which is close by.",
+        "website": "https://www.partsbase.com",
+        "what_it_does": "PartsBase runs an online B2B marketplace and parts locator for aviation, aerospace and defense. Buyers and sellers use it to find and trade aircraft parts, aircraft and engines. It also sells market and government-contract data, advertising, ERP/API integrations, and the PBExpo trade show. Its site says it serves 6,000+ customers in 140+ countries, including airlines, OEMs, MROs, FBOs and suppliers.",
+        "customers_in_aviation": "yes \u2013 airlines, MROs, OEMs, FBOs, suppliers and defense contractors are its core customers",
+        "business_model": "mix: software and data marketplace platform, plus advertising, transaction (PartStore) and events (PBExpo)",
+        "revenue_type": "mix, mostly subscription (memberships) plus advertising, transactional (PartStore, PBExpress one-time $300 access) and event revenue; exact split unknown",
+        "employees": "About 302\u2013307: Revelio Labs (302, March 2026) and LinkedIn (307 employees listed, size band shown as 51-200). RocketReach shows 306. An older EverybodyWiki figure was 199 (2015).",
+        "founded": "1996",
+        "ownership": "independent/owner-led. It was private after going private in 2002 (per EverybodyWiki), and the CEO's LinkedIn summary says it was built without financial or operating partners. I did not confirm this on a current ownership source.",
+        "sources": [
+          "https://www.partsbase.com",
+          "https://en.everybodywiki.com/PartsBase",
+          "https://www.linkedin.com/company/partsbase-com",
+          "https://www.reveliolabs.com/companies/partsbase/employees",
+          "https://rocketreach.co/partsbase-inc-profile_b5c7ce1cf42e0da4",
+          "https://pitchbook.com/profiles/company/132456-07"
+        ]
+      }
+    },
+    {
+      "company": "GlobalAir.com",
+      "hq": "Louisville, KY",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        78.0,
+        78.0,
+        78.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 15.3,
+      "n_tool_calls": 4,
+      "chars": {
+        "in": 21281,
+        "out": 1795,
+        "model_calls": 3
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The LinkedIn page, the Aviation Pros profile and the GLADA directory all describe GlobalAir.com as an aviation website based in Louisville, KY. The GLADA directory places it at Bowman Field.",
+        "website": "https://www.globalair.com/",
+        "what_it_does": "GlobalAir.com runs an online aviation marketplace and information site. It has an Aircraft Exchange for aircraft for sale or lease, an Airport Resource Center with US airport data, FBO fuel prices, an aviation directory, events and news. Its audience is general aviation, business aircraft and regional airline users, including brokers, FBOs and aviation marketers. Its websites get more than 100,000 unique visitors a month (Aviation Pros).",
+        "customers_in_aviation": "yes - brokers, FBOs, aircraft sellers and buyers, and aviation marketers",
+        "business_model": "data/online marketplace and advertising (listings, directory and marketing services)",
+        "revenue_type": "unknown (likely subscription or advertising listings, but I did not see this confirmed)",
+        "employees": "2-10 (LinkedIn company size field); LinkedIn shows 29 associated employees; ContactOut says 18",
+        "founded": "1995",
+        "ownership": "independent/owner-led (LinkedIn lists it as privately held; no parent group found)",
+        "sources": [
+          "https://www.globalair.com/",
+          "https://www.linkedin.com/company/globalair-com",
+          "https://www.aviationpros.com/home/company/11300793/globalaircom",
+          "https://members.glada.aero/directory/Details/globalair-com-2741811",
+          "https://contactout.com/company/GlobalAircom-25637/headquarters"
+        ]
+      }
+    },
+    {
+      "company": "AvBuyer",
+      "hq": "UK",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        61.0,
+        61.0,
+        55.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "ownership: check for parent/investor before outreach"
+      ],
+      "found": true,
+      "seconds": 38.2,
+      "n_tool_calls": 6,
+      "chars": {
+        "in": 33682,
+        "out": 1892,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Name and business (business aircraft marketplace and magazine) match across avbuyer.com, Tracxn and Companies House results. Registered in Thames Ditton, Surrey, UK.",
+        "website": "https://www.avbuyer.com",
+        "what_it_does": "AvBuyer runs an online marketplace where dealers and owners list business jets, turboprops, helicopters and piston aircraft for sale. It also publishes magazines, articles and market intelligence, and sells advertising and a services directory. Its customers are aircraft sellers and dealers, aviation service providers and aircraft buyers and operators.",
+        "customers_in_aviation": "yes - business and general aviation aircraft buyers, sellers, dealers, operators and service providers",
+        "business_model": "mix of online listings marketplace, publishing/media and advertising",
+        "revenue_type": "unknown (likely advertising and listing packages; the sources I read don't say)",
+        "employees": "13 (Tracxn, legal entity AVBUYER LTD, as of Dec 2024); 21 (Tracxn company profile, Sep 2026)",
+        "founded": "1996 (Tracxn); Companies House shows incorporation on 5 Jul 1995",
+        "ownership": "part of a larger group - Tracxn says it was acquired by Flying Media on 3 Oct 2023",
+        "sources": [
+          "https://www.avbuyer.com/?lang=eng",
+          "https://tracxn.com/d/companies/avbuyer/__Zm6jKLdQaSSSWi9sAEJNTz2sHryOrAf2cLfffW6wkp8",
+          "https://find-and-update.company-information.service.gov.uk/company/03076494",
+          "https://uk.linkedin.com/company/avbuyer"
+        ]
+      }
+    },
+    {
+      "company": "AIC Title Service",
+      "hq": "Oklahoma City, OK",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        87.0,
+        87.0,
+        87.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 21.9,
+      "n_tool_calls": 4,
+      "chars": {
+        "in": 36062,
+        "out": 1705,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company's own site and directory listings describe an aircraft title and escrow firm. Its address is 6350 W. Reno, Oklahoma City, OK, which matches the location given.",
+        "website": "https://www.aictitle.com/",
+        "what_it_does": "AIC provides aircraft title searches and reports, escrow closings, FAA Aircraft Registry and International Registry filings, lien clearance and title insurance. It also runs the Aircraft Closing Room\u2122, a virtual closing platform with a transaction tracker. Customers are aircraft owners, buyers, sellers, dealers, brokers, lenders, insurers and law firms.",
+        "customers_in_aviation": "yes \u2013 all customers are in aircraft transactions (owners, dealers, lenders, insurers, aviation law firms)",
+        "business_model": "services (title and escrow), with a proprietary software platform supporting delivery",
+        "revenue_type": "transactional (fees per title search and escrow closing)",
+        "employees": "40+ (company website); about 50 (RocketReach, which also lists $50.2M revenue and is a less reliable third-party estimate)",
+        "founded": "1989 (company website)",
+        "ownership": "independent/owner-led (the website lists an individual owner)",
+        "sources": [
+          "https://www.aictitle.com/",
+          "https://www.aictitle.com/about.html",
+          "https://orders.aictitle.com/default.aspx?tabid=944&sqs=AUbx3b9GFCClBbILnyu+Fg==",
+          "https://rocketreach.co/aic-title-service-llc-profile_b5c8baf4f42e3596",
+          "https://www.linkedin.com/company/aic-title-service"
+        ]
+      }
+    },
+    {
+      "company": "Insured Aircraft Title Service",
+      "hq": "Oklahoma City, OK",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        87.0,
+        84.0,
+        84.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 23.6,
+      "n_tool_calls": 5,
+      "chars": {
+        "in": 47056,
+        "out": 2014,
+        "model_calls": 5
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company website lists the same name and the aircraft title and escrow business. Its office is at 21 East Main Street, Oklahoma City. LinkedIn and BBB list the same address.",
+        "website": "https://www.insuredaircraft.com/",
+        "what_it_does": "It provides aircraft title searches, escrow, FAA document preparation and filing, and title and lien clearing. It also handles International Registry filings, special registration numbers, KYC/AML programs and foreign currency accounts. Its customers are aircraft buyers, sellers, lenders, brokers and operators in business aviation worldwide.",
+        "customers_in_aviation": "yes - all customers are in aircraft transactions (buyers, sellers, lenders, dealers, brokers)",
+        "business_model": "services (title and escrow services for aircraft transactions)",
+        "revenue_type": "transactional (fees per aircraft closing, title search and filing)",
+        "employees": "LinkedIn lists the company size as 11-50 and shows about 20 employees on the profile. The company website shows a team of escrow agents and document staff.",
+        "founded": "1963 (company website says 'Since 1963')",
+        "ownership": "unknown (LinkedIn lists it as privately held; the legal name is an LLC, and no parent or investor was found)",
+        "sources": [
+          "https://www.insuredaircraft.com/",
+          "https://www.insuredaircraft.com/contact/",
+          "https://www.linkedin.com/company/insured-aircraft-title-service",
+          "https://www.bbb.org",
+          "https://www.allbiz.com"
+        ]
+      }
+    },
+    {
+      "company": "Aviapages",
+      "hq": "Dubai, UAE",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        77.0,
+        77.0,
+        77.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 56.7,
+      "n_tool_calls": 9,
+      "chars": {
+        "in": 157123,
+        "out": 2110,
+        "model_calls": 8
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Name and business aviation line match. Sources say it launched in Dubai in 2013 and attends Dubai events. LinkedIn lists headquarters in Chisinau, Moldova, so Dubai may be only the commercial base.",
+        "website": "https://aviapages.com",
+        "what_it_does": "Aviapages runs a B2B online platform and marketplace for business aviation. It offers charter quote requests, directories of operators, brokers, FBOs and MROs, empty-leg listings, a flight time and price calculator, and APIs. Customers are charter operators, brokers, FBOs and aviation software providers. Operators and clients deal directly, and Aviapages takes no commission.",
+        "customers_in_aviation": "yes - all customers are in business aviation (operators, brokers, FBOs, aviation software firms)",
+        "business_model": "software and data platform (marketplace, APIs, directories)",
+        "revenue_type": "subscription (PRO plans, monthly or yearly, and API plans, with a 14-day free trial)",
+        "employees": "11-50 (LinkedIn company size band); about 7 (Aeroleads); about 10 staff named on the company's About page",
+        "founded": "2012 (LinkedIn); launched in Dubai in 2013 (ZoomInfo and Emerald Media)",
+        "ownership": "unknown. LinkedIn lists it as privately held, and no investor or parent was found.",
+        "sources": [
+          "https://aviapages.com/",
+          "https://www.linkedin.com/company/aviapages-com",
+          "https://aviapages.com/about_aviapages/",
+          "https://aviapages.com/pricing/?tab=api",
+          "https://www.zoominfo.com/c/aviapages/358810778",
+          "https://aeroleads.com/c/aviapages-com",
+          "https://www.emeraldmedia.co.uk/4/clients/1905/aviapages/"
+        ]
+      }
+    },
+    {
+      "company": "Plane Finder",
+      "hq": "UK",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        60.0,
+        60.0,
+        60.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "size: likely too small or too large"
+      ],
+      "found": true,
+      "seconds": 109.7,
+      "n_tool_calls": 9,
+      "chars": {
+        "in": 66184,
+        "out": 2244,
+        "model_calls": 6
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Wikipedia and LinkedIn both describe Plane Finder, a flight-tracking service run by Pinkfroot Ltd and headquartered in Southampton, UK. This matches the UK location given.",
+        "website": "https://planefinder.net",
+        "what_it_does": "It runs a real-time flight tracking service, available as a website and as mobile apps (free, premium 3D and AR). It collects data from its own network of ADS-B and MLAT receivers, plus FAA and FLARM feeds. LinkedIn says it also supplies flight data to industries for business intelligence and analytics, and to the aviation sector.",
+        "customers_in_aviation": "partly. Consumers and enthusiasts are the main users. LinkedIn says its data also serves aviation and other industries, and the number of aviation customers is unclear.",
+        "business_model": "mix of consumer apps and data services (flight tracking data and apps)",
+        "revenue_type": "unknown. Likely a mix of app subscriptions and data licensing, but I didn't confirm this.",
+        "employees": "2-10 (LinkedIn company page for Pinkfroot, which shows 5 employees on the platform)",
+        "founded": "2009",
+        "ownership": "independent/owner-led. Wikipedia lists Pinkfroot Ltd as the owner, and Tracxn describes the company as unfunded with founders listed. A forum thread questions who ultimately owns it, and I couldn't open it.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Plane_Finder",
+          "https://www.linkedin.com/company/pinkfroot",
+          "https://tracxn.com/d/companies/plane-finder/__q_pX-So4aDPsRlvZhi4gEDSKrV9LF3kmB5jINgvT6Q8",
+          "https://forum.planefinder.net/threads/who-actually-owns-planefinder.1542/",
+          "https://find-and-update.company-information.service.gov.uk/company/06978849"
+        ]
+      }
+    },
+    {
+      "company": "AirNav Systems (RadarBox)",
+      "hq": "Naples, FL",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        81.0,
+        78.0,
+        81.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 24.5,
+      "n_tool_calls": 5,
+      "chars": {
+        "in": 45336,
+        "out": 2035,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "AirNav Systems' own site says it is headquartered in Naples, Florida. RadarBox was renamed AirNav Radar in Dec 2024. Wikipedia says Tampa, which looks outdated.",
+        "website": "https://airnavsystems.com/",
+        "what_it_does": "AirNav Systems is a flight data provider. It sells real-time flight data APIs and cloud fleet and airport tools (FlightWatch, AirportWatch, GPS integrity monitoring). It also sells ADS-B hardware. It runs a network of 55,000+ ADS-B receivers and the consumer flight-tracking platform AirNav Radar, formerly RadarBox. B2B customers are 100+ aviation businesses, government agencies, airlines, media organizations and airports in 60+ countries.",
+        "customers_in_aviation": "yes - airlines, airports, operators, FBOs and government agencies are the core B2B customers; a consumer app serves aviation enthusiasts",
+        "business_model": "mix: data/software (APIs, SaaS fleet and airport tools) plus a consumer tracking platform and ADS-B hardware sales",
+        "revenue_type": "unknown (likely a mix of subscriptions and API data licences, but the pages I read don't say)",
+        "employees": "11-50 (LinkedIn company size band; LinkedIn lists 26 employees on the platform). The About page says the team spans 7+ countries.",
+        "founded": "2001",
+        "ownership": "independent/owner-led (privately held; founder and CEO listed as owner on Wikipedia). A 2020 partnership with BrightCap Ventures is reported, but I couldn't confirm whether it was an equity stake.",
+        "sources": [
+          "https://airnavsystems.com/about-us/",
+          "https://en.wikipedia.org/wiki/AirNav_Systems",
+          "https://www.linkedin.com/company/airnav-systems",
+          "https://www.airnavradar.com/about",
+          "https://www.highergov.com/awardee/airnav-systems-llc-265324967/"
+        ]
+      }
+    },
+    {
+      "company": "iFlightPlanner",
+      "hq": "Ada, OK",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        66.0,
+        66.0,
+        66.0
+      ],
+      "hard_fail": "one-person/dormant/early-stage",
+      "flags": [
+        "size: likely too small or too large",
+        "location differs from the export: check it is the right company"
+      ],
+      "found": true,
+      "seconds": 52.0,
+      "n_tool_calls": 8,
+      "chars": {
+        "in": 60715,
+        "out": 1919,
+        "model_calls": 5
+      },
+      "profile": {
+        "found": true,
+        "location_matches": false,
+        "match_note": "Name and line of business (GA flight planning software) match one company. Its website, LinkedIn, CB Insights and Tracxn put it in Ann Arbor, MI, not Ada, OK.",
+        "website": "https://www.iflightplanner.com/",
+        "what_it_does": "iFlightPlanner makes web, iPad and iPhone flight planning tools for U.S. general aviation pilots. They include aviation charts on Google Maps, weather, FAA-compliant weather briefs, weight & balance, flight plan filing and an online logbook. It also offers data services such as chart map tiles and business and fuel price data, and it partners with AOPA to give AOPA members access.",
+        "customers_in_aviation": "yes - general aviation pilots, flight instructors and AOPA members",
+        "business_model": "software (web and mobile app) with some data services",
+        "revenue_type": "unknown (the site shows a Join/account model and AOPA-bundled versions, but I did not see pricing)",
+        "employees": "about 3 (Tracxn, Sep 2026); 2-10 (LinkedIn company size)",
+        "founded": "2009 (Tracxn and LinkedIn)",
+        "ownership": "independent/owner-led (privately held, unfunded per Tracxn)",
+        "sources": [
+          "https://www.iflightplanner.com/",
+          "https://www.cbinsights.com/company/iflightplanner",
+          "https://tracxn.com/d/companies/iflightplanner/__zVG78pNDfapAoPB1-MAK5reZrZrPVBvOizm4S_dVJHs",
+          "https://www.linkedin.com/company/iflightplanner",
+          "https://www.iflightplanner.com/aopa/versions/"
+        ]
+      }
+    },
+    {
+      "company": "AirlineApps",
+      "hq": "US",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        77.0,
+        72.0,
+        80.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 26.6,
+      "n_tool_calls": 6,
+      "chars": {
+        "in": 50602,
+        "out": 1853,
+        "model_calls": 6
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Airline Apps, Inc. runs a pilot application platform at airlineapps.com. LinkedIn lists its headquarters in Alpharetta, GA, US, which matches the US location given.",
+        "website": "https://www.airlineapps.com/",
+        "what_it_does": "It runs an online application service where pilots and other aviation job seekers fill in one application and submit it to many participating airlines. Airlines and aviation employers use its software to store, sort, track and hire applicants. Pilots pay a membership fee, and airlines also post recruitment content on its channels.",
+        "customers_in_aviation": "yes \u2013 airlines and aviation employers (e.g. regional airlines, cargo carriers and CBP Air and Marine Operations) and pilots",
+        "business_model": "software (online application platform and marketplace) with a recruiting and advertising element",
+        "revenue_type": "subscription (annual pilot membership of about $98.95 per The Flying Engineer search snippet; employer fees unknown)",
+        "employees": "11-50 (LinkedIn company size band; LinkedIn shows 16 employees)",
+        "founded": "2002 (LinkedIn)",
+        "ownership": "unknown \u2013 LinkedIn lists it as privately held",
+        "sources": [
+          "https://www.linkedin.com/company/airline-apps-inc",
+          "https://www.airlineapps.com/about/",
+          "https://www.airlineapps.com/",
+          "https://theflyingengineer.com/listing/airline-apps/",
+          "https://marketplace.icims.com/en-US/apps/230992/airline-apps"
+        ]
+      }
+    },
+    {
+      "company": "Airline Economics",
+      "hq": "London, UK",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "location differs from the export: check it is the right company"
+      ],
+      "found": true,
+      "seconds": 24.1,
+      "n_tool_calls": 5,
+      "chars": {
+        "in": 38027,
+        "out": 2064,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": false,
+        "match_note": "Airline Economics Ltd is a publishing and events company for aviation finance. Companies House shows it was formerly Aviation News Ltd. The registered office is in Stoke-on-Trent. The list's London location may reflect a London office or event base.",
+        "website": "https://www.aviationnews-online.com",
+        "what_it_does": "Airline Economics Ltd publishes the Airline Economics magazine and other aviation finance and leasing titles. It runs aviation finance and leasing conferences in Dublin, Singapore, Dubai, New York, London and other cities, plus awards events. Customers are aviation finance and leasing firms, airlines, MROs, lawyers and other industry players, who pay for advertising, sponsorship, event attendance and memberships.",
+        "customers_in_aviation": "yes - audience and clients are aviation finance, leasing, airline and MRO companies",
+        "business_model": "mix of publishing, events and awards, with some data and analytics products (Airline Economics+)",
+        "revenue_type": "transactional - event, sponsorship and advertising revenue, plus subscriptions and memberships. The split is unconfirmed.",
+        "employees": "unknown",
+        "founded": "2010 (incorporated 20 Aug 2010 as Aviation News Ltd, renamed Airline Economics Ltd in July 2025, per Companies House)",
+        "ownership": "unknown - appears to be a private limited company; no parent group was seen",
+        "sources": [
+          "https://www.aviationnews-online.com/about",
+          "https://www.aviationnews-online.com/magazines",
+          "https://find-and-update.company-information.service.gov.uk/company/07351543",
+          "https://www.growthfrontiersevents.com/",
+          "https://open.endole.co.uk/insight/brand/4984-aviation-news-ltd"
+        ]
+      }
+    },
+    {
+      "company": "mba Aviation",
+      "hq": "Arlington, VA",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        84.0,
+        84.0,
+        84.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 53.6,
+      "n_tool_calls": 6,
+      "chars": {
+        "in": 61044,
+        "out": 1828,
+        "model_calls": 5
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company's own site and LinkedIn list US headquarters at 2101 Wilson Blvd, Arlington VA. Both describe an aviation advisory firm founded in 1992. The site also lists a London office.",
+        "website": "https://www.mba.aero/",
+        "what_it_does": "Aviation advisory firm (formerly Morten Beyer & Agnew). It provides aircraft and engine valuations, asset management (FleetWatch Technical), forecasting and modeling, airline and airport consulting, and IATA-accredited safety auditing. It also sells digital products, REDBOOK (aircraft valuation platform) and JumpseatSMS (safety management software). Customers are investment banks, airlines, lessors and government agencies.",
+        "customers_in_aviation": "yes - airlines, lessors, airports, investment banks and government agencies in aviation",
+        "business_model": "mix: advisory/consulting services plus software and data products (REDBOOK, JumpseatSMS)",
+        "revenue_type": "unknown - likely a mix of project work and subscriptions (REDBOOK, JumpseatSMS) and recurring safety audits, but the sources don't say",
+        "employees": "11-50 (LinkedIn company size band); LinkedIn shows 56 employee profiles",
+        "founded": "1992",
+        "ownership": "unknown - LinkedIn lists it as privately held; the site stresses independence from conflicts of interest. The sources don't name the owner type.",
+        "sources": [
+          "https://www.mba.aero/",
+          "https://www.mba.aero/about/ouroffices/",
+          "https://www.mba.aero/about/our-company/",
+          "https://www.linkedin.com/company/mba-aviation"
+        ]
+      }
+    },
+    {
+      "company": "PASSUR Aerospace",
+      "hq": "Dallas, TX",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        86.0,
+        89.0,
+        83.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "location differs from the export: check it is the right company"
+      ],
+      "found": true,
+      "seconds": 18.3,
+      "n_tool_calls": 4,
+      "chars": {
+        "in": 28977,
+        "out": 1304,
+        "model_calls": 3
+      },
+      "profile": {
+        "found": true,
+        "location_matches": false,
+        "match_note": "Name and aviation-software business match PASSUR's own site and S&P profile. The profile lists the base as Orlando, FL, not Dallas, TX.",
+        "website": "https://passur.com/",
+        "what_it_does": "PASSUR sells the ARiVA SaaS platform and aviation data services. They cover predictive analytics, real-time alerts, collaborative workflow, flight tracking, ADS-B, and landing-fee billing. Customers are airlines, airports, cargo carriers, business aviation operators, air navigation service providers, and government agencies.",
+        "customers_in_aviation": "yes \u2013 the company says it serves 60+ of the world's busiest airports, 9,000+ aircraft and 100+ airlines",
+        "business_model": "mix of software (SaaS) and data services",
+        "revenue_type": "unknown \u2013 likely subscription/recurring SaaS and data services, but the pages I read don't state it",
+        "employees": "43 (StockAnalysis/S&P Global profile)",
+        "founded": "1967 (StockAnalysis/S&P Global profile)",
+        "ownership": "public (OTC: PSSR)",
+        "sources": [
+          "https://passur.com/",
+          "https://passur.com/about-us/",
+          "https://stockanalysis.com/quote/otc/PSSR/company/"
+        ]
+      }
+    },
+    {
+      "company": "GPMS (Foresight MX)",
+      "hq": "Canada",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        72.0,
+        72.0,
+        72.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "ownership: check for parent/investor before outreach",
+        "location differs from the export: check it is the right company"
+      ],
+      "found": true,
+      "seconds": 45.0,
+      "n_tool_calls": 7,
+      "chars": {
+        "in": 95803,
+        "out": 2512,
+        "model_calls": 6
+      },
+      "profile": {
+        "found": true,
+        "location_matches": false,
+        "match_note": "Name and product match: GPMS International (Foresight MX helicopter HUMS). Its offices are in Waterbury, Vermont, USA, not Canada. Canada appears only as a customer location.",
+        "website": "https://www.gpms-vt.com/",
+        "what_it_does": "GPMS develops Foresight MX, a predictive health and usage monitoring system (HUMS) for helicopters. It combines lightweight onboard sensors and hardware with cloud software for component and engine health monitoring, flight data monitoring and rotor track and balance. Customers are helicopter operators and maintainers, such as utility, air ambulance, firefighting and corporate operators. It also works with OEMs such as Bell, MD and Robinson.",
+        "customers_in_aviation": "yes. Helicopter operators and OEM partners, plus some eVTOL developers.",
+        "business_model": "mix: onboard hardware plus cloud software, sold as HUMS-as-a-Service, with STC certification and installation through a certified installer network",
+        "revenue_type": "unknown. The site describes a HUMS-as-a-Service model, which suggests subscription, but no pricing or revenue split is given. Hardware sales are probably transactional.",
+        "employees": "11-50 (LinkedIn company size; LinkedIn lists 53 employees on the platform). A VCET article from January 2024 says a 20-person team. ZoomInfo says 38.",
+        "founded": "2013 (VCET article and LinkedIn). The company history says the idea started in 2012, and the firm began as Green Power Monitoring Systems in the wind industry.",
+        "ownership": "unknown. LinkedIn lists it as privately held. A third-party aggregator (thecompanycheck.com) names Hearst and DiamondStream Partners as investors, which suggests venture backing, but I could not confirm this from a primary source.",
+        "sources": [
+          "https://www.gpms-vt.com/",
+          "https://www.gpms-vt.com/history/",
+          "https://www.linkedin.com/company/gpms-vt/",
+          "https://vcet.co/gpms-company-spotlight/",
+          "https://www.zoominfo.com/pic/gpms-inc/359300727",
+          "https://www.thecompanycheck.com/company/b/gpms/cnb89vp6o5u4j3sdq"
+        ]
+      }
+    },
+    {
+      "company": "Spectro / Jet-Care",
+      "hq": "Hanover, NJ",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        80.0,
+        80.0,
+        80.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "size: likely too small or too large"
+      ],
+      "found": true,
+      "seconds": 37.2,
+      "n_tool_calls": 6,
+      "chars": {
+        "in": 64268,
+        "out": 2125,
+        "model_calls": 5
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Company site lists Jet-Care International, 3 Saddle Road, Cedar Knolls NJ, which is in Hanover Township. The group is headquartered in Odiham, UK, with labs in the UK, the US and Switzerland.",
+        "website": "https://www.jet-care.com/",
+        "what_it_does": "Laboratory condition-monitoring services: oil, hydraulic fluid, fuel, debris and filter analysis, plus engine trend monitoring by Gas Path Analysis. Customers are aviation operators (including helicopter operators), marine (including superyachts) and industrial users in over 140 countries. Customers send in samples using kits and view results on the webECHO portal.",
+        "customers_in_aviation": "yes. Aviation is the core market, with aircraft gas turbine engine and helicopter operators. Marine and industrial are also served.",
+        "business_model": "services (laboratory analysis and engine trend monitoring), with a software/portal element (webECHO, iECHO GPA)",
+        "revenue_type": "unknown. Likely recurring, since it runs ongoing sample-analysis programs and continuous engine monitoring, but the pages I read do not state the revenue model.",
+        "employees": "LinkedIn shows 99 employees on the company page and a 51-200 size band. This is for the whole group, not just the NJ site.",
+        "founded": "1976",
+        "ownership": "independent/owner-led. The company website describes it as privately owned and independent, and LinkedIn lists it as privately held.",
+        "sources": [
+          "https://www.jet-care.com/",
+          "https://www.jet-care.com/contact.html",
+          "https://www.linkedin.com/company/spectro-jet-care",
+          "https://www.spectro-oil.com/contact-jet-care-usa.html",
+          "https://www.aviationpros.com/aircraft-maintenance-technology/mros-repair-shops/inspection-testing/company/10135750/jet-care-international-inc"
+        ]
+      }
+    },
+    {
+      "company": "QOCO Systems",
+      "hq": "Fort Myers, FL",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        83.0,
+        83.0,
+        83.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "location differs from the export: check it is the right company"
+      ],
+      "found": true,
+      "seconds": 66.3,
+      "n_tool_calls": 6,
+      "chars": {
+        "in": 37646,
+        "out": 1767,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": false,
+        "match_note": "Aviation maintenance software firm QOCO Systems Ltd matches by name and line of business. LinkedIn and its website put it in Espoo, Finland, not Fort Myers. A Florida entity, QOCO Systems Inc., is registered in Jacksonville.",
+        "website": "https://www.qoco.aero/",
+        "what_it_does": "QOCO sells SaaS software for aviation technical operations and maintenance. Products cover line maintenance planning, engine fleet management, MRO shop visit planning, tooling and GSE management (MROTools), and the Aviadex data exchange platform. Customers are airlines, MROs and OEMs.",
+        "customers_in_aviation": "yes \u2013 airlines, MROs and OEMs are its core customers; its website claims zero lifetime customer churn",
+        "business_model": "software (SaaS) with integration and implementation services",
+        "revenue_type": "unknown \u2013 the SaaS offering suggests subscription, but no pricing or contract terms were seen",
+        "employees": "51-200 (LinkedIn company size band); LinkedIn lists 71 employee profiles",
+        "founded": "2009 (LinkedIn; the website says it has built aviation Tech Ops software since 2009)",
+        "ownership": "unknown \u2013 LinkedIn lists it as privately held; no owner or investor information was found",
+        "sources": [
+          "https://www.qoco.aero/",
+          "https://www.qoco.aero/about-qoco",
+          "https://www.linkedin.com/company/qoco/",
+          "https://www.bizapedia.com/fl/qoco-systems-inc.html",
+          "https://www.aircraftit.com/vendors/qoco/"
+        ]
+      }
+    },
+    {
+      "company": "Predictronics",
+      "hq": "Cincinnati, OH",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        63.0,
+        63.0,
+        63.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 33.8,
+      "n_tool_calls": 5,
+      "chars": {
+        "in": 54728,
+        "out": 1950,
+        "model_calls": 5
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Company site and LinkedIn describe the same AI predictive-maintenance software firm (PDX). LinkedIn lists HQ in Cincinnati, OH. The website footer shows a Norwood, OH address, which is inside Cincinnati.",
+        "website": "http://predictronics.com/",
+        "what_it_does": "Predictronics sells PDX, an end-to-end AI and machine-learning software platform. It collects and analyzes sensor and industrial data for predictive maintenance, condition-based monitoring and predictive quality. It also provides services to deploy these solutions. Customers are industrial and manufacturing firms, including automotive, semiconductor, energy, logistics, robotics and equipment makers. LinkedIn says it has served more than 80 businesses, many of them Fortune 500.",
+        "customers_in_aviation": "partly. The site has a commercial aircraft case study: a proof of concept for an airline predicting flow control valve failures from flight data. Aviation is not the main focus.",
+        "business_model": "mix of software (PDX platform) and engineering/analytics services",
+        "revenue_type": "unknown. The site shows platform and project work, but I saw no pricing or contract terms.",
+        "employees": "11-50 (LinkedIn company size band; LinkedIn shows 9 employees listed on its platform)",
+        "founded": "2013 (LinkedIn)",
+        "ownership": "Privately held (LinkedIn). Investor backing is not confirmed, so independent vs. VC-backed is unknown.",
+        "sources": [
+          "http://predictronics.com/",
+          "https://www.linkedin.com/company/predictronics",
+          "https://predictronics.com/Use_Case_Aircraft.html",
+          "https://companiesbio.com/CIK-0001787154-company-predictronics-corp-info.html"
+        ]
+      }
+    },
+    {
+      "company": "Aerogility",
+      "hq": "UK",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        75.0,
+        75.0,
+        75.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 34.3,
+      "n_tool_calls": 6,
+      "chars": {
+        "in": 65901,
+        "out": 1636,
+        "model_calls": 5
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Company website and Aerostack profile both describe Aerogility, an aviation maintenance-planning digital twin company. Registered in London, UK, with a US office in Atlanta.",
+        "website": "https://www.aerogility.com",
+        "what_it_does": "Aerogility sells cloud-based, AI-driven digital twin software that uses agent-based simulation. It supports fleet, maintenance, engine lifecycle and supply chain planning, and what-if scenario planning. Customers are airlines, defence organisations and other operators of complex, high-maintenance assets.",
+        "customers_in_aviation": "yes. Airlines such as easyJet and Wizz Air (selected Feb 2026) use it, and the company also names defence and civil users.",
+        "business_model": "software (cloud SaaS decision-support platform)",
+        "revenue_type": "unknown. The platform is cloud SaaS and likely subscription, but no pricing or contract terms were seen.",
+        "employees": "11-50 (LinkedIn and Aerostack); LinkedIn shows 26 employee profiles",
+        "founded": "2009 (Aerostack)",
+        "ownership": "unknown. LinkedIn lists it as privately held, and no investor information was seen.",
+        "sources": [
+          "https://www.aerogility.com/",
+          "https://www.aerogility.com/about/",
+          "https://aerostack.ai/vendor/aerogility",
+          "https://www.linkedin.com/company/aerogility"
+        ]
+      }
+    },
+    {
+      "company": "AviaCost",
+      "hq": "Milwaukee, WI",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        60.0,
+        77.0,
+        60.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 22.0,
+      "n_tool_calls": 4,
+      "chars": {
+        "in": 24196,
+        "out": 1627,
+        "model_calls": 3
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company's LinkedIn page lists its headquarters as Milwaukee, WI. Its website describes an aircraft operating-cost platform in business aviation, and LinkedIn links to the same site.",
+        "website": "https://aviacost.com/",
+        "what_it_does": "AviaCost is a cloud-based platform for business aviation. It models operating cost and total cost of ownership across 200+ aircraft types. Features include side-by-side comparison of up to 5 aircraft, trip cost analysis, finance and residual value modeling, charter and fractional comparisons, and client-ready reports. Customers are aircraft brokers, advisors, flight departments, owners/operators and family offices. A sister product, JetsIntel, provides aircraft market data.",
+        "customers_in_aviation": "yes - brokers, flight departments, owners/operators and family offices in business aviation",
+        "business_model": "software (SaaS), with a related market-data product (JetsIntel)",
+        "revenue_type": "subscription (plans from about $175/month, with a trial)",
+        "employees": "2-10 (LinkedIn)",
+        "founded": "2024 (AviaCost launch, per its website and LinkedIn). Its founder created a predecessor tool in 2011 and sold it.",
+        "ownership": "independent/owner-led (LinkedIn says privately held; the website describes a founder-led company)",
+        "sources": [
+          "https://aviacost.com/",
+          "https://aviacost.com/about",
+          "https://www.linkedin.com/company/aviacost",
+          "https://aviacost.com/pricing"
+        ]
+      }
+    },
+    {
+      "company": "AircraftPost",
+      "hq": "US",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        70.0,
+        70.0,
+        70.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "ownership: check for parent/investor before outreach",
+        "size: likely too small or too large"
+      ],
+      "found": true,
+      "seconds": 54.5,
+      "n_tool_calls": 5,
+      "chars": {
+        "in": 37475,
+        "out": 1609,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Company website and Aerolist and LinkedIn listings all describe AircraftPost, a business aviation market intelligence provider in the Albany/Clifton Park, New York area, US. It is part of AIN Media Group.",
+        "website": "https://aircraftpost.com/",
+        "what_it_does": "AircraftPost provides a subscription market intelligence platform for business aviation. It covers about 18,000 business jets and includes current market listings, historical reported sales back to 2018, fleet statistics and operating cost analysis. Its customers are owners, operators, brokers, appraisers, lenders and OEMs who use it for acquisition, sale, financing and fleet planning decisions.",
+        "customers_in_aviation": "yes \u2013 business aviation owners, operators, brokers, appraisers, lenders and OEMs",
+        "business_model": "data (subscription market intelligence platform with an in-house research team)",
+        "revenue_type": "subscription",
+        "employees": "2-10 (LinkedIn company size; the website lists 4 team members; LeadIQ and RocketReach show about 5-6)",
+        "founded": "unknown",
+        "ownership": "part of a larger group (AIN Media Group Inc.)",
+        "sources": [
+          "https://aircraftpost.com/",
+          "https://aircraftpost.com/pages/about_us",
+          "https://aerolist.aero/albany/aircraftpost-inc",
+          "https://www.linkedin.com/company/aircraftpost1"
+        ]
+      }
+    },
+    {
+      "company": "AirInsight.com",
+      "hq": "Baltimore, MD",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        75.0,
+        67.0,
+        67.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "size: likely too small or too large"
+      ],
+      "found": true,
+      "seconds": 21.9,
+      "n_tool_calls": 6,
+      "chars": {
+        "in": 25959,
+        "out": 1719,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The LinkedIn page for AirInsight.com lists Baltimore, MD as headquarters. It describes commercial aviation media and analysis, and the search results show the same name and business on airinsight.com.",
+        "website": "https://airinsight.com",
+        "what_it_does": "AirInsight is a boutique aviation media and analysis firm. It publishes independent analysis, proprietary KPIs and industry data on airlines and aircraft makers. A linked consulting and research arm (airinsightresearch.com) offers strategy and market analysis. It also offers subscriber access to aviation data models covering fleets, fuel burn and airline metrics.",
+        "customers_in_aviation": "yes. Subscribers named on its research site include OEMs, airlines, lessors, MROs and financial firms.",
+        "business_model": "mix of media, data/research subscriptions and consulting services",
+        "revenue_type": "unknown. The research site mentions data model subscriptions, and consulting work is likely project-based. No revenue figures were seen.",
+        "employees": "2-10 (LinkedIn company size; LinkedIn shows 6 employees listed)",
+        "founded": "2009 (LinkedIn)",
+        "ownership": "independent/owner-led (LinkedIn lists it as privately held; no parent or investor was seen)",
+        "sources": [
+          "https://www.linkedin.com/company/airinsight",
+          "https://airinsight.com/",
+          "https://airinsight.com/about-us/",
+          "https://airinsightresearch.com/"
+        ]
+      }
+    },
+    {
+      "company": "Visual Approach Analytics",
+      "hq": "McKinney, TX",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        72.0,
+        72.0,
+        67.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "size: likely too small or too large"
+      ],
+      "found": true,
+      "seconds": 34.3,
+      "n_tool_calls": 4,
+      "chars": {
+        "in": 38488,
+        "out": 1828,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Company website and LinkedIn both give McKinney, TX as the base. Both describe a commercial aviation analytics and advisory firm, and the LinkedIn page links to visualapproach.io.",
+        "website": "https://visualapproach.io/",
+        "what_it_does": "Commercial aviation market advisory and research firm. It does bespoke analysis (investor decks, market studies, expert testimony, fleet and network work) and publishes subscription research. The research includes Aircraft Intelligence Monthly, airline deep dives, aircraft values and lease rates, and a chart Slide Library. Customers are aircraft investors, lessors, OEMs and airlines.",
+        "customers_in_aviation": "yes. Customers are aircraft investors, lessors, OEMs and airlines. Named readers include Marathon Asset Management, Jackson Square Aviation and ITE Management.",
+        "business_model": "mix: advisory services plus subscription research and data/content, with appraisals offered through a partner firm.",
+        "revenue_type": "mix of project (advisory) and subscription (research plans from $65 a month)",
+        "employees": "2-10 (LinkedIn company size). LinkedIn lists 2 employees on the platform. The website team page shows about 4 or more people, some of them partners from other firms.",
+        "founded": "2020 (LinkedIn)",
+        "ownership": "independent/owner-led. LinkedIn lists it as privately held, and the website describes a founder-led boutique.",
+        "sources": [
+          "https://visualapproach.io/",
+          "https://visualapproach.io/about/",
+          "https://www.linkedin.com/company/visual-approach",
+          "https://theflyingengineer.com/listing/visual-approach-analytics/"
+        ]
+      }
+    },
+    {
+      "company": "Milanamos",
+      "hq": "France",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        78.0,
+        81.0,
+        78.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 25.8,
+      "n_tool_calls": 4,
+      "chars": {
+        "in": 25011,
+        "out": 1683,
+        "model_calls": 3
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Company site and LinkedIn describe Milanamos SAS, an aviation data and analytics firm. The contact page puts it in Sophia Antipolis, France. LinkedIn lists its headquarters at Les Issambres, France.",
+        "website": "https://www.milanamos.com/",
+        "what_it_does": "Milanamos sells aviation market-intelligence and route-planning software, mainly the PlanetOptim platform. It covers traffic, revenue and capacity analytics, 10-year forecasts, route development, network optimisation, fleet planning and ancillary revenue data. Customers are airlines, airports, civil aviation authorities and travel-tech providers.",
+        "customers_in_aviation": "yes. Airlines, airports and civil aviation authorities are its clients.",
+        "business_model": "mix of software and data, with some consulting",
+        "revenue_type": "unknown. The platform and data products suggest subscriptions, but no pricing or contract details were seen.",
+        "employees": "11-50 (LinkedIn company size band). LinkedIn also lists 7 employees on the platform.",
+        "founded": "2014 per LinkedIn. The Company Check says 2013.",
+        "ownership": "independent/owner-led. LinkedIn lists it as privately held, and no investor or parent group was found.",
+        "sources": [
+          "https://www.milanamos.com/",
+          "https://www.milanamos.com/about-us/",
+          "https://www.linkedin.com/company/milanamos-sas",
+          "https://www.milanamos.com/contact/",
+          "https://www.thecompanycheck.com/company/b/milanamos/68c74404109545888",
+          "https://po.milanamos.com/"
+        ]
+      }
+    },
+    {
+      "company": "Predictive Aviation Analytics Inc.",
+      "hq": "Albuquerque, NM",
+      "searcher": "drop",
+      "agent": "pursue",
+      "scores": [
+        60.0,
+        75.0,
+        60.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 34.4,
+      "n_tool_calls": 4,
+      "chars": {
+        "in": 27649,
+        "out": 1788,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The name and line of business match on LinkedIn and in search results. The company is in Albuquerque, NM (813 El Serrano Ct SW), the same place as the list export.",
+        "website": "https://predictiveaviation.com/",
+        "what_it_does": "It sells patent-pending predictive-maintenance software. The software reads flight data recorder and sensor data downloaded after flights and flags anomalies. It then sends component-failure probabilities to airline maintenance management so repairs can be scheduled before breakdowns, delays or cancellations. The target customers are airlines.",
+        "customers_in_aviation": "yes. The product is aimed at airlines and their maintenance management. No named customers were seen.",
+        "business_model": "software",
+        "revenue_type": "unknown. No pricing or contract information was found. A subscription model is plausible but unconfirmed.",
+        "employees": "2-10 (LinkedIn company size band; LinkedIn shows 2 employees listed). RocketReach also lists 2 employees.",
+        "founded": "2015 (LinkedIn)",
+        "ownership": "unknown. LinkedIn lists it as privately held, probably independent and small, but this is not confirmed.",
+        "sources": [
+          "https://www.linkedin.com/company/predictiveaviationanalytics",
+          "https://predictiveaviation.com/",
+          "https://predictiveaviation.com/technology/",
+          "https://rocketreach.co/predictive-aviation-analytics-inc-profile_b45c50f7fc6e0c34",
+          "https://www.chamberofcommerce.com/business-directory/new-mexico/albuquerque/aviation-consultant/2013693504-predictive-aviation"
+        ]
+      }
+    },
+    {
+      "company": "StorkJet",
+      "hq": "Katowice, Poland",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        87.0,
+        87.0,
+        87.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 17.5,
+      "n_tool_calls": 4,
+      "chars": {
+        "in": 26265,
+        "out": 1632,
+        "model_calls": 3
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company's own site and LinkedIn describe aviation fuel-efficiency software. LinkedIn lists the headquarters at Sobieskiego 2, Katowice. Polish registry and directory listings show StorkJet Sp. z o.o.",
+        "website": "https://storkjet.com/",
+        "what_it_does": "StorkJet sells software that analyses airlines' flight data to monitor aircraft performance and fuel efficiency. Its products are AdvancedAPM (performance monitoring), FuelPro (a fuel dashboard with pilot feedback) and FlyGuide (an EFB app for pilots, with a flight-profile optimisation version). Customers are airlines.",
+        "customers_in_aviation": "yes \u2013 airlines are the core customers. The company says 1700 aircraft use its solutions, and a named airline case study appears on LinkedIn.",
+        "business_model": "software",
+        "revenue_type": "unknown (likely subscription or licence, but no pricing or contract terms were seen)",
+        "employees": "LinkedIn shows the 51-200 size band, with 47 employees listed on the platform. No other source was read.",
+        "founded": "2014",
+        "ownership": "independent/owner-led (LinkedIn says privately held; Tracxn says unfunded; the CEO is also the founder)",
+        "sources": [
+          "https://storkjet.com/about-storkjet/",
+          "https://www.linkedin.com/company/storkjet/",
+          "https://storkjet.com/",
+          "https://tracxn.com/d/companies/storkjet/__GnyJ3ogSDEEc6a_JUCPzwmdmZnPHrm85nsD2zmXbP9k",
+          "https://theflyingengineer.com/listing/storkjet/"
+        ]
+      }
+    },
+    {
+      "company": "Nordic Reliability",
+      "hq": "US",
+      "searcher": "drop",
+      "agent": "drop",
+      "scores": [
+        39.0,
+        39.0,
+        39.0
+      ],
+      "hard_fail": "Not aviation-related (no aviation customers; sells to power, industrial and data-center users) and appears early-stage (founded 2026).",
+      "flags": [
+        "size: likely too small or too large"
+      ],
+      "found": true,
+      "seconds": 14.0,
+      "n_tool_calls": 3,
+      "chars": {
+        "in": 19916,
+        "out": 1827,
+        "model_calls": 3
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Name matches the predictive-maintenance firm Nordic Reliability, LLC. Its website and the California business and federal contractor listings put it in Seaside, CA, USA. It is not an aviation company.",
+        "website": "https://www.nordicreliability.com/",
+        "what_it_does": "It provides predictive maintenance testing for rotating machinery and electrical equipment. The tests include vibration, oil, ultrasound, motor, infrared and corona analysis. Findings are graded and logged in its online platform, Predictive Uptime. Its stated customers are power generation and other users of rotating equipment, such as utilities, manufacturing, oil & gas, water treatment and data centers.",
+        "customers_in_aviation": "no. The sources list power, industrial and data-center customers and don't mention aviation.",
+        "business_model": "mix of services (route-based condition monitoring and testing) and software (the Predictive Uptime platform)",
+        "revenue_type": "unknown. Route-based programs suggest recurring service contracts, but no pricing or contract terms were seen.",
+        "employees": "unknown. No source gave a headcount.",
+        "founded": "2026 (CB Insights). This looks very recent, and a Jan 2026 Bizapedia record and May 2026 SAM.gov registration fit that.",
+        "ownership": "unknown. It is a California LLC and looks independent, but no owner information was confirmed.",
+        "sources": [
+          "https://www.nordicreliability.com/",
+          "https://www.nordicreliability.com/services",
+          "https://www.cbinsights.com/company/nordic-reliability",
+          "https://www.bizapedia.com/ca/nordic-reliability-llc.html",
+          "https://sam.directory/contractors/nordic-reliability-llc-c8tun3ykvur4"
+        ]
+      }
+    },
+    {
+      "company": "Apex Oil Lab",
+      "hq": "Grand Rapids, MI",
+      "searcher": "review",
+      "agent": "drop",
+      "scores": [
+        48.0,
+        45.0,
+        48.0
+      ],
+      "hard_fail": "Not aviation-related: customers are industrial, automotive, marine, mining and other non-aviation markets.",
+      "flags": [],
+      "found": true,
+      "seconds": 74.2,
+      "n_tool_calls": 9,
+      "chars": {
+        "in": 72796,
+        "out": 1988,
+        "model_calls": 9
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Company site and BBB/Chamber listings describe an independent oil analysis lab in Grand Rapids, MI (E Paris Ave SE), matching name and line of business.",
+        "website": "https://apexoillab.com/",
+        "what_it_does": "Independent oil and fluid analysis laboratory offering testing of new and used lubricants for condition monitoring and preventive maintenance. Most results are returned within 24 hours. Customers are industrial and commercial equipment operators across the U.S.",
+        "customers_in_aviation": "no - markets listed are industrial, automotive, commercial vehicle, marine, landfill, off-highway, mining, power generation, agriculture and railway; aviation not mentioned",
+        "business_model": "services (laboratory testing)",
+        "revenue_type": "transactional",
+        "employees": "about 10-11 (RocketReach: 10; LeadIQ: 11)",
+        "founded": "unknown",
+        "ownership": "independent/owner-led",
+        "sources": [
+          "https://apexoillab.com/",
+          "https://apexoillab.com/oil-analysis-customers/",
+          "https://apexoillab.com/about-us/",
+          "https://www.bbb.org",
+          "https://www.machinerylubrication.com/buyersguide/company/info/104",
+          "https://rocketreach.co/apex-oil-lab-management_b469eb19fc5cae69",
+          "https://leadiq.com/c/apex-oil-lab/5a1dd0002300005900d7ff8e/employee-directory"
+        ]
+      }
+    },
+    {
+      "company": "MRT Laboratories",
+      "hq": "South Houston, TX",
+      "searcher": "review",
+      "agent": "drop",
+      "scores": [
+        59.0,
+        59.0,
+        59.0
+      ],
+      "hard_fail": "not aviation-related",
+      "flags": [],
+      "found": true,
+      "seconds": 47.9,
+      "n_tool_calls": 6,
+      "chars": {
+        "in": 71788,
+        "out": 2236,
+        "model_calls": 6
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company website, LinkedIn and directory listings all give 305 Nebraska St, South Houston, TX as the address for an oil/machine-fluid analysis lab. The name and business match.",
+        "website": "https://www.mrtlaboratories.com/",
+        "what_it_does": "ISO 17025-accredited lab that tests lubricating oil, turbine oil, coolant, refrigerant and fuel, and also does analytical ferrography. Customers use the results for condition-based preventive maintenance of rotating equipment. It serves more than 200 active clients, mainly Gulf Coast refining, chemical, power, manufacturing, oil and gas, water and maritime customers. Reports are delivered through an online portal called MRT Tracker.",
+        "customers_in_aviation": "partly: the client list names 'aeronautical engineering' as one of many industries, but aviation is not a focus",
+        "business_model": "services (laboratory testing) with a software portal for reporting",
+        "revenue_type": "transactional, with repeat per-sample testing from recurring monitoring programs",
+        "employees": "unknown. The company site describes a small team: two Certified Lubrication Specialists, lab technicians and two customer support specialists. I did not see a headcount.",
+        "founded": "2000 (LinkedIn and PrivCo); one directory says 2001",
+        "ownership": "independent/owner-led. The company site names a president and owner, and LinkedIn lists it as privately held.",
+        "sources": [
+          "https://www.mrtlaboratories.com/",
+          "https://www.mrtlaboratories.com/the-company",
+          "https://www.linkedin.com/company/mrt-laboratories-llc",
+          "https://www.privco.com/company/mrt-laboratories",
+          "https://www.worldenergynews.com/companies/company/mrt-laboratories-llc-205626",
+          "https://www.chamberofcommerce.com/business-directory/texas/south-houston/laboratory/6212510-mrt-laboratories-oil-analysis"
+        ]
+      }
+    },
+    {
+      "company": "MyFAA.com",
+      "hq": "Chicago, IL",
+      "searcher": "review",
+      "agent": "pursue",
+      "scores": [
+        81.0,
+        81.0,
+        81.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 12.3,
+      "n_tool_calls": 4,
+      "chars": {
+        "in": 18980,
+        "out": 1760,
+        "model_calls": 3
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company website, LinkedIn and PrivCo all describe MyFAA.com as an aviation compliance software company. LinkedIn and PrivCo both put its headquarters in Chicago, IL.",
+        "website": "https://myfaa.com/",
+        "what_it_does": "MyFAA.com sells software for aviation compliance. It covers FAA-accepted training and an LMS, SMS/CAPA programs, aircraft maintenance tracking, and calibration and shelf-life tracking. It also offers services: Part 145 repair station setup, technical manual authoring, aircraft relocation and FAA DAR services. It runs a free aviation marketplace as well. Customers are OEMs, repair stations, air carriers, distributors, MROs, operators and aircraft owners.",
+        "customers_in_aviation": "yes - FAA-certified OEMs, repair stations, air carriers, distributors, MROs and aircraft owners",
+        "business_model": "mix: software (LMS, SMS/CAPA, maintenance tracking) plus compliance services and a marketplace",
+        "revenue_type": "unknown. The software is likely subscription-based, but no pricing was seen. The setup and authoring services are likely project-based.",
+        "employees": "11-50 (LinkedIn company size band). LinkedIn lists only 4 employee profiles.",
+        "founded": "2019 (LinkedIn and PrivCo)",
+        "ownership": "unknown. LinkedIn lists the type as 'Partnership', and PrivCo calls it privately held. It appears independent, but this is unconfirmed.",
+        "sources": [
+          "https://myfaa.com/",
+          "https://www.linkedin.com/company/myfaa-com",
+          "https://www.privco.com/company/myfaacom",
+          "https://www.faasafety.gov/FAASTApp/directory/view.aspx?appID=25452"
+        ]
+      }
+    },
+    {
+      "company": "FindAircraft.com",
+      "hq": "Oakland, TN",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        63.0,
+        63.0,
+        66.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "size: likely too small or too large"
+      ],
+      "found": true,
+      "seconds": 32.6,
+      "n_tool_calls": 5,
+      "chars": {
+        "in": 38166,
+        "out": 1966,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The website, LinkedIn page and directory listings all show FindAircraft.com, run by Interactive Design, LLC, with its HQ at PO Box 67, Oakland, TN 38060.",
+        "website": "https://findaircraft.com/",
+        "what_it_does": "FindAircraft.com is an online aircraft-for-sale search engine and marketplace. It collects 18,000+ daily listings of jets, turboprops, pistons and helicopters. It also offers the ADN membership, sales-history and market reports, and paid 'Elite Aircraft' ad packages. Customers are aircraft dealers and sellers who advertise, and aircraft buyers and researchers.",
+        "customers_in_aviation": "yes - aircraft dealers, sellers and buyers",
+        "business_model": "data / online marketplace and advertising (listings database plus market reports)",
+        "revenue_type": "mix - seller ad packages and ADN dealer memberships (likely recurring), plus listing promotions. The sources don't confirm this, so treat it as unknown.",
+        "employees": "2-10 (LinkedIn company size; LinkedIn shows 4 profiles). ZoomInfo says 7, RocketReach says 4, and AllBiz says about 1 at the Somerville location.",
+        "founded": "1998 (LinkedIn and company website)",
+        "ownership": "independent/owner-led (small privately held LLC; LinkedIn type 'Partnership'). This is not confirmed further.",
+        "sources": [
+          "https://findaircraft.com/",
+          "https://www.linkedin.com/company/findaircraft-com",
+          "https://www.zoominfo.com/pic/findaircraftcom/344042168",
+          "https://rocketreach.co/findaircraftcom-profile_b47c7175fc49b586",
+          "https://www.allbiz.com",
+          "https://theflyingengineer.com/listing/findaircraft/"
+        ]
+      }
+    },
+    {
+      "company": "Jet Advisors",
+      "hq": "Bedford, MA",
+      "searcher": "pursue",
+      "agent": "review",
+      "scores": [
+        56.0,
+        60.0,
+        56.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "size: likely too small or too large"
+      ],
+      "found": true,
+      "seconds": 30.1,
+      "n_tool_calls": 6,
+      "chars": {
+        "in": 67745,
+        "out": 1902,
+        "model_calls": 5
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Company website, LinkedIn and directory listings all show Jet Advisors, a private jet consultancy at 200 Hanscom Drive, Bedford, MA. This matches the given location.",
+        "website": "https://jetadvisors.com/",
+        "what_it_does": "Independent private jet consulting and brokerage firm. Services include aircraft acquisition and sales, appraisals, fleet planning, fractional ownership consulting, invoice auditing, charter, and data-driven benchmarking of costs. Customers are private jet owners, buyers and charter users. The firm says it is paid solely by its clients.",
+        "customers_in_aviation": "partly. Clients are private aircraft owners, buyers and charter users, so they sit in business aviation. They are not airlines or MROs.",
+        "business_model": "services (consulting, brokerage and appraisal, with proprietary data tools)",
+        "revenue_type": "project / transactional (brokerage and consulting fees). A 'Jet Advisors Membership' is also listed, but I did not confirm whether it is recurring.",
+        "employees": "2-10 (LinkedIn); RocketReach lists 3 employees and about $1M revenue",
+        "founded": "2003 (LinkedIn)",
+        "ownership": "independent/owner-led (the website describes it as an independent, privately held LLC)",
+        "sources": [
+          "https://jetadvisors.com/",
+          "https://jetadvisors.com/aviation-services/",
+          "https://www.linkedin.com/company/jet-advisors-llc",
+          "https://rocketreach.co/jet-advisors-llc-management_b5f51ff8f42d2bfe",
+          "https://www.chamberofcommerce.com/business-directory/massachusetts/bedford/aircraft-rental-service/2028103447-jet-advisors"
+        ]
+      }
+    },
+    {
+      "company": "Guardian Jet",
+      "hq": "Guilford, CT",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        79.0,
+        74.0,
+        74.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 16.9,
+      "n_tool_calls": 4,
+      "chars": {
+        "in": 34822,
+        "out": 1731,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Company website and LinkedIn both show an aviation brokerage at 102A Broad Street, Guilford, CT, with a London office. The name and business match.",
+        "website": "https://www.guardianjet.com/",
+        "what_it_does": "Guardian Jet is a business jet brokerage, consulting and asset-management firm. It helps clients buy and sell pre-owned jets. It also provides appraisals, fleet planning and aircraft valuation, and it offers online tools such as JetFinder. Its customers are corporate and private business-aircraft owners and operators, including Fortune 100 companies. It partners with Capstone Jet Charter for on-demand charter.",
+        "customers_in_aviation": "yes \u2013 business aircraft owners, corporate flight departments and buyers/sellers of jets",
+        "business_model": "services (brokerage, consulting, appraisals) with some data/online tools",
+        "revenue_type": "transactional (brokerage commissions), plus project-based consulting and appraisal fees",
+        "employees": "LinkedIn shows 11-50 as the company size band and 'view all 61 employees'. The company's own site says 30+ aviation professionals.",
+        "founded": "2002",
+        "ownership": "independent/owner-led (LinkedIn lists it as privately held). I did not see any sign of PE or group ownership.",
+        "sources": [
+          "https://www.guardianjet.com/",
+          "https://www.linkedin.com/company/guardian-jet",
+          "https://www.guardianjet.com/about-guardian-jet/aircraft-broker.cfm",
+          "https://bjtonline.com/company/guardian-jet",
+          "https://luxuryglobus.com/sellers/guardian-jet"
+        ]
+      }
+    },
+    {
+      "company": "CoachAir Aviation Intelligence",
+      "hq": "Morris, MN",
+      "searcher": "review",
+      "agent": "drop",
+      "scores": [
+        75.0,
+        75.0,
+        75.0
+      ],
+      "hard_fail": "Early-stage: controlled alpha testing with about 12 early adopters, no confirmed paid deployment",
+      "flags": [
+        "size: likely too small or too large"
+      ],
+      "found": true,
+      "seconds": 59.1,
+      "n_tool_calls": 6,
+      "chars": {
+        "in": 75305,
+        "out": 1988,
+        "model_calls": 6
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Name and aviation-software business match on the company website and LinkedIn. LinkedIn lists Sarasota, FL as primary HQ and Morris, MN as a second location.",
+        "website": "https://www.gocoachair.com/",
+        "what_it_does": "CoachAir is building a white-label aviation intelligence platform that verifies operator authority, aircraft, crew, insurance and trip legality before booking. It also offers escrow-protected payments, quoting and booking, and compliance automation. Customers are Part 135 charter operators, brokers, FBOs, airports, medevac and defense users. It is in controlled alpha testing.",
+        "customers_in_aviation": "yes - Part 135 operators, charter brokers, FBOs, airports, medevac and defense",
+        "business_model": "software (SaaS/infrastructure-as-a-service, white-label) plus transaction-based fees and some integration services",
+        "revenue_type": "subscription plus transactional (recurring platform subscriptions and transaction revenue). Paid deployment has not yet been confirmed; about 12 early adopters are in testing.",
+        "employees": "11-50 (LinkedIn company size band; LinkedIn shows 7 employees on the platform)",
+        "founded": "2022 (LinkedIn, Aero NextGen)",
+        "ownership": "independent/owner-led (privately held, founder-led). The website has an Investors section, but I found no outside funding details.",
+        "sources": [
+          "https://www.gocoachair.com/",
+          "https://www.linkedin.com/company/coachairai",
+          "https://www.linkedin.com/pulse/coachair-aviation-intelligence-coachairai-kivac/",
+          "https://www.aero-nextgen.com/vendors/coachair-aviation-intelligence/"
+        ]
+      }
+    },
+    {
+      "company": "Aviation Data Solutions",
+      "hq": "UK",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        72.0,
+        72.0,
+        72.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 18.9,
+      "n_tool_calls": 3,
+      "chars": {
+        "in": 18101,
+        "out": 1535,
+        "model_calls": 3
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company website and LinkedIn page describe the same business aviation data and software company. LinkedIn lists its headquarters as London, GB.",
+        "website": "https://aviationdata.aero/",
+        "what_it_does": "It builds data and software for business and general aviation. Its main product is the Airport Pricing Calculator (APC), which instantly works out airport and handling charges. It also offers the Handling Pricing Manager (HPM), a free tool for handling agents. It also offers E.M.M.A., a free fuel-uplift recording app, and an API (ADI) that connects pricing to broker and charter platforms. Customers are aircraft operators, owners, brokers, charter platforms and handling agents.",
+        "customers_in_aviation": "yes - business and general aviation operators, brokers and handling agents",
+        "business_model": "software and data (SaaS/DaaS and API), with some bespoke software development",
+        "revenue_type": "unknown (the pages don't say how it charges. HPM and E.M.M.A. are free to users, so revenue probably comes from APC and API access.)",
+        "employees": "11-50 (LinkedIn company size band; LinkedIn shows 11 employees on the platform)",
+        "founded": "2019 (LinkedIn)",
+        "ownership": "unknown (LinkedIn lists it as privately held)",
+        "sources": [
+          "https://aviationdata.aero/",
+          "https://uk.linkedin.com/company/aviationdatasolutions"
+        ]
+      }
+    },
+    {
+      "company": "Aviation Analytics",
+      "hq": "Tampa, FL",
+      "searcher": "drop",
+      "agent": "drop",
+      "scores": [
+        78.0,
+        78.0,
+        78.0
+      ],
+      "hard_fail": "Early-stage and likely one-person: founded 2024, site describes a single founder, no staff found.",
+      "flags": [
+        "size: likely too small or too large",
+        "location differs from the export: check it is the right company"
+      ],
+      "found": true,
+      "seconds": 69.3,
+      "n_tool_calls": 7,
+      "chars": {
+        "in": 102698,
+        "out": 1669,
+        "model_calls": 7
+      },
+      "profile": {
+        "found": true,
+        "location_matches": false,
+        "match_note": "Name matches a single aviation data and air-service consulting firm, Aviation Analytics LLC. I found no Tampa address on any page I read, so the location is unconfirmed.",
+        "website": "https://www.aviation-analytics.com/",
+        "what_it_does": "Air service development consulting and aviation data products for airports of all sizes. Services include leakage studies, quarterly traffic and fare analysis, route forecasts and Essential Air Service support. Data products cover TSA passenger throughput, T-100 airline traffic and origin-and-destination demand data.",
+        "customers_in_aviation": "yes \u2013 airports and Essential Air Service communities",
+        "business_model": "mix of consulting services and data products (data portal)",
+        "revenue_type": "mix of project (consulting studies) and recurring reports and data access; exact split unknown",
+        "employees": "unknown (the site describes a single founder; no headcount found)",
+        "founded": "2024 (per the About page snippet in search results)",
+        "ownership": "independent/owner-led (founder-led LLC)",
+        "sources": [
+          "https://www.aviation-analytics.com/",
+          "https://www.aviation-analytics.com/about"
+        ]
+      }
+    },
+    {
+      "company": "Avint - Aviation Intelligence",
+      "hq": "Stockholm, Sweden",
+      "searcher": "drop",
+      "agent": "drop",
+      "scores": [
+        60.0,
+        69.0,
+        63.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 26.3,
+      "n_tool_calls": 4,
+      "chars": {
+        "in": 23800,
+        "out": 1545,
+        "model_calls": 3
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "avint.ai names Aviation Intelligence EU AB, Stockholm, and sells AI agents for airline planning. The LinkedIn page 'Avint - Aviation Intelligence' and the FundedIQ profile agree. The US firm Avint LLC is a different company.",
+        "website": "https://www.avint.ai/",
+        "what_it_does": "Avint sells a suite of AI agents that act as a 'world model' for airline networks. The agents cover cost per block hour, route evaluation, catchment and demand, network simulation, schedule reliability, and lease and fleet management. Customers are airlines, airports and aviation advisory firms. The site names an airline-strategy advisory firm and an airline as partners, and lists several carriers in its cost model.",
+        "customers_in_aviation": "yes: airline and airport planning teams; an advisory firm and an airline are named as partners",
+        "business_model": "software (AI agent platform, likely with some advisory or services work)",
+        "revenue_type": "unknown (the site shows 'Book a call' and no pricing)",
+        "employees": "1-10 (FundedIQ)",
+        "founded": "unknown",
+        "ownership": "VC-backed (small seed round of about $20k in Mar 2026, per FundedIQ); likely an early-stage startup",
+        "sources": [
+          "https://www.avint.ai/",
+          "https://fundediq.co/avint-avint-ai-funding/",
+          "https://www.linkedin.com/company/avint-ai"
+        ]
+      }
+    },
+    {
+      "company": "Roche Aviation",
+      "hq": "Miami, FL",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        62.0,
+        62.0,
+        65.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "size: likely too small or too large"
+      ],
+      "found": true,
+      "seconds": 17.7,
+      "n_tool_calls": 3,
+      "chars": {
+        "in": 20524,
+        "out": 1470,
+        "model_calls": 3
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Own website and LinkedIn match: aviation rotables, evacuation equipment and brokered repairs. LinkedIn lists Hialeah, FL, and MapQuest lists a Miami address. Both are in the Miami area.",
+        "website": "https://www.rocheaviation.com/",
+        "what_it_does": "Roche Aviation sells aircraft rotables and emergency equipment such as evacuation slides and life vests. It also brokers repairs through partner MROs. Its LinkedIn page shows it advertising parts such as ATR42/72 hydraulic pumps. Customers appear to be commercial aviation operators and similar buyers.",
+        "customers_in_aviation": "yes - serves commercial aviation (rotables, evacuation equipment, MRO brokering)",
+        "business_model": "mix: parts trading/distribution of rotables plus brokered repair services (outsourced to partner MROs)",
+        "revenue_type": "transactional",
+        "employees": "2-10 (LinkedIn company size)",
+        "founded": "2017 (LinkedIn)",
+        "ownership": "independent/owner-led (LinkedIn lists it as privately held; no group or investor found)",
+        "sources": [
+          "https://www.rocheaviation.com/",
+          "https://www.linkedin.com/company/roche-aviation",
+          "https://www.mapquest.com/us/florida/roche-aviation-inc-430792506",
+          "https://www.dnb.com/business-directory/company-profiles.roche_aviation_llc.46c7d80af1e37e93c988ee3665aea09d.html"
+        ]
+      }
+    },
+    {
+      "company": "BF Aerospace",
+      "hq": "Fort Lauderdale, FL",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        70.0,
+        65.0,
+        65.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "business model: manufacturing/equipment"
+      ],
+      "found": true,
+      "seconds": 52.2,
+      "n_tool_calls": 8,
+      "chars": {
+        "in": 120598,
+        "out": 2234,
+        "model_calls": 8
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company's own website describes a Fort Lauderdale-area aircraft parts distributor and FAA/EASA repair station. Its address is Sunrise, FL, next to Fort Lauderdale airport, and listings say Sunrise or Davie.",
+        "website": "https://bfaerospace.com/",
+        "what_it_does": "It is a wholesale distributor of commercial aircraft and engine parts, both rotables and consumables, mainly for Boeing and Airbus. It also runs an FAA, EASA and DOT certified repair station for emergency equipment such as evacuation slides, life rafts and life vests. Customers are airlines and other operators worldwide.",
+        "customers_in_aviation": "yes. Airline customers named include Spirit, Delta, jetBlue, ANA and Korean Air, and the site cites 2,000+ customers in 160 countries.",
+        "business_model": "mix: parts distribution and asset trading, engine parts strategies, and repair/overhaul of inflatables and emergency equipment",
+        "revenue_type": "transactional (parts sales, exchanges and leasing) plus project-based repairs; no sign of subscriptions",
+        "employees": "LinkedIn shows 11-50 employees (49 profiles listed). A personal LinkedIn profile snippet mentions a 'family of companies with 350 employees', which probably covers a wider group. The company's own site gives no headcount.",
+        "founded": "2007 (LinkedIn); the company website says 'over 17 years'",
+        "ownership": "independent/owner-led. LinkedIn lists the type as 'Partnership', and the website names two co-founders as co-CEOs. I found no evidence of PE or VC backing.",
+        "sources": [
+          "https://bfaerospace.com/",
+          "https://bfaerospace.com/about-us/",
+          "https://bf.linkedin.com/company/bf-aerospace",
+          "https://aerolist.aero/sunrise/bf-aerospace",
+          "https://www.bizprofile.net/fl/sunrise/bf-aerospace-llc"
+        ]
+      }
+    },
+    {
+      "company": "Aerosecure Maintenance & Avionics",
+      "hq": "Phoenix, AZ",
+      "searcher": "pursue",
+      "agent": "drop",
+      "scores": [
+        52.0,
+        55.0,
+        55.0
+      ],
+      "hard_fail": "Operator-type MRO/repair station business; thesis buys service/data providers, not MROs themselves.",
+      "flags": [
+        "business model: manufacturing/equipment",
+        "location differs from the export: check it is the right company"
+      ],
+      "found": true,
+      "seconds": 81.0,
+      "n_tool_calls": 9,
+      "chars": {
+        "in": 75127,
+        "out": 2225,
+        "model_calls": 8
+      },
+      "profile": {
+        "found": true,
+        "location_matches": false,
+        "match_note": "Name and line of business match on the company website, FAA repair-station listing and LinkedIn snippet. It is based at Buckeye Municipal Airport, Buckeye AZ (west of Phoenix), not Phoenix.",
+        "website": "https://www.aerosecureavionics.com/",
+        "what_it_does": "A general aviation maintenance and avionics facility. It does avionics and electrical installs (ADS-B up to fully integrated flight systems) and pitot-static and transponder certifications. It also does annual, 100-hour and 50-hour inspections. It is an FAA Part 145 authorized repair station. Customers appear to be owners and operators of general aviation aircraft.",
+        "customers_in_aviation": "yes - general aviation aircraft owners and operators",
+        "business_model": "services (maintenance, avionics installation and repair station work)",
+        "revenue_type": "project and transactional (inspections and installs). Some recurring inspection and compliance work, such as annuals and transponder checks.",
+        "employees": "unknown (no count found in the sources I read)",
+        "founded": "2013 (LinkedIn snippet)",
+        "ownership": "unknown (appears independent and owner-led, but I did not confirm this)",
+        "sources": [
+          "https://www.aerosecureavionics.com/",
+          "https://www.aerosecureavionics.com/mainteance/",
+          "https://eflight.com/repair-stations/aerosecure-llc",
+          "https://www.linkedin.com/company/aerosecure-avionics",
+          "https://www.buckeyeairport.com/",
+          "https://fyiaero.com/services/business/aerosecure-maintenance-avionics-buckeye-az"
+        ]
+      }
+    },
+    {
+      "company": "Air Sense Avionics",
+      "hq": "Portland, OR",
+      "searcher": "pursue",
+      "agent": "review",
+      "scores": [
+        50.0,
+        50.0,
+        50.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "size: likely too small or too large",
+        "location differs from the export: check it is the right company"
+      ],
+      "found": true,
+      "seconds": 27.3,
+      "n_tool_calls": 3,
+      "chars": {
+        "in": 21048,
+        "out": 1492,
+        "model_calls": 3
+      },
+      "profile": {
+        "found": true,
+        "location_matches": false,
+        "match_note": "Same name, phone [phone removed]) and avionics business on the company website, D&B/Buzzfile (Portland) and LinkedIn. LinkedIn and Aerolist put it at Scappoose, OR, near Portland.",
+        "website": "https://www.asavionics.com/",
+        "what_it_does": "Avionics shop that installs avionics, troubleshoots, designs custom panels, and does restorations and retrofits. It works on Garmin and Avidyne systems, autopilots, ADS-B and glass cockpit conversions. Customers are aircraft owners and flying clubs in the Pacific Northwest, from single-engine piston aircraft to light jets.",
+        "customers_in_aviation": "yes - general aviation aircraft owners and flying clubs",
+        "business_model": "services (avionics installation and maintenance shop)",
+        "revenue_type": "project",
+        "employees": "2-10 (LinkedIn company size; LinkedIn shows 3 employees listed)",
+        "founded": "2018 (LinkedIn)",
+        "ownership": "independent/owner-led (LinkedIn lists it as privately held; no parent group seen)",
+        "sources": [
+          "https://www.asavionics.com/",
+          "https://www.linkedin.com/company/asavionics",
+          "https://aerolist.aero/scappoose/air-sense-avionics-inc",
+          "https://www.buzzfile.com",
+          "https://www.dnb.com/business-directory/company-profiles.air_sense_avionics_inc.7dfa4d81a4a1432dc8fef5333aa5fbb6.html"
+        ]
+      }
+    },
+    {
+      "company": "Neubert Aero Corp",
+      "hq": "Brooksville, FL",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        73.0,
+        73.0,
+        73.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "business model: manufacturing/equipment",
+        "location differs from the export: check it is the right company"
+      ],
+      "found": true,
+      "seconds": 63.0,
+      "n_tool_calls": 5,
+      "chars": {
+        "in": 38362,
+        "out": 1893,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": false,
+        "match_note": "The name and airport-safety business match across the company website, LinkedIn and Bluebook. The website now gives Tampa, FL as HQ. LinkedIn and Bluebook still list Brooksville, FL.",
+        "website": "https://airportnac.com/",
+        "what_it_does": "It designs and makes airport safety equipment: low-profile barricades, temporary runway closure markers, and safety lights and flags. It also sells runway friction testing devices, including a smartphone app, and an airfield inspection GIS product. Its services include construction safety plan review and runway friction planning and training, plus helipad and vertiport consulting. Customers are airport operators, contractors and engineers, and the company says its products are used at over 300 airports worldwide.",
+        "customers_in_aviation": "yes \u2013 airport operators, airfield contractors and engineers (airports worldwide)",
+        "business_model": "mix: manufacturing of airport safety products, plus consulting/services and an airfield inspection GIS product",
+        "revenue_type": "transactional (product sales via quotes and online cart), with some project-based services; no clear subscription evidence",
+        "employees": "11-50 (LinkedIn company page)",
+        "founded": "1998",
+        "ownership": "independent/owner-led (privately held; service-disabled veteran-owned small business)",
+        "sources": [
+          "https://airportnac.com/",
+          "https://airportnac.com/about-neubert/",
+          "https://www.linkedin.com/company/neubert-aero-corp-",
+          "https://www.mapquest.com/us/florida/neubert-aero-corp-278559968",
+          "https://www.thebluebook.com/iProView/298485/neubert-aero-corp/material-suppliers/"
+        ]
+      }
+    },
+    {
+      "company": "APEX Waterjetting Global",
+      "hq": "Palm City, FL",
+      "searcher": "pursue",
+      "agent": "review",
+      "scores": [
+        40.0,
+        40.0,
+        40.0
+      ],
+      "hard_fail": null,
+      "flags": [
+        "business model: manufacturing/equipment"
+      ],
+      "found": true,
+      "seconds": 22.6,
+      "n_tool_calls": 5,
+      "chars": {
+        "in": 37856,
+        "out": 1895,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company website and LinkedIn both list APEX Waterjetting Global, LLC, a UHP waterjetting equipment maker, in Palm City, FL 34990. The name and line of business match.",
+        "website": "https://apexwaterjetting.com/",
+        "what_it_does": "APEX designs, manufactures, sells and supports ultra-high-pressure waterjetting systems, parts, tools and accessories. It also offers equipment rentals and technical support. Customers include industrial cleaning, shipyard, offshore oil and gas, power generation, automotive, food and beverage, surface-prep contractors, and roads and runways (pavement-marking and runway-rubber removal).",
+        "customers_in_aviation": "partly \u2013 airports are named customers for runway rubber and stripe removal. Aviation is one of several end markets.",
+        "business_model": "mix of manufacturing and parts/consumables sales, plus equipment sales and rentals. It also acts as a distributor for another company's pumps.",
+        "revenue_type": "transactional (parts, consumables, equipment sales and rentals). Some repeat consumables demand is likely, but no subscription was seen.",
+        "employees": "11-50 (LinkedIn company page)",
+        "founded": "2011 (company website 'Since 2011'). LinkedIn says 2019.",
+        "ownership": "unknown. LinkedIn lists it as privately held, and the site shows it as APEX Waterjetting Global, LLC. No parent or investor was seen.",
+        "sources": [
+          "https://apexwaterjetting.com/",
+          "https://apexwaterjetting.com/about/",
+          "https://in.linkedin.com/company/apex-waterjetting-global",
+          "https://apexwaterjetting.com/contact-info/"
+        ]
+      }
+    },
+    {
+      "company": "Crossroads Drug and Alcohol Testing",
+      "hq": "Duarte, CA",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        62.0,
+        62.0,
+        68.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 25.1,
+      "n_tool_calls": 3,
+      "chars": {
+        "in": 31763,
+        "out": 1646,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Company website and directory listings show Crossroads Drug & Alcohol Testing at 1755 Huntington Dr, Duarte, CA. It does DOT and non-DOT testing, and its other sites are Los Angeles and West Memphis, AR.",
+        "website": "https://crossroadsdrugtesting.com/",
+        "what_it_does": "Third-party administrator (TPA) and collection-site operator for DOT and non-DOT drug and alcohol testing. Services include random consortium management, FMCSA Clearinghouse support, mobile on-site testing, electronic chain-of-custody, DOT physicals and Live Scan fingerprinting. Customers are transportation employers, contractors, DOT agencies, other employers and individuals.",
+        "customers_in_aviation": "partly: aviation is listed among the DOT-regulated industries served, but the main focus is trucking and FMCSA",
+        "business_model": "services (compliance testing and TPA, with clinic and mobile collection)",
+        "revenue_type": "mix of recurring compliance (random consortium and program management) and transactional (per-test fees)",
+        "employees": "unknown",
+        "founded": "unknown (website says 28+ years of experience, which suggests about the late 1990s)",
+        "ownership": "unknown (appears independent, but no ownership statement was found)",
+        "sources": [
+          "https://crossroadsdrugtesting.com/",
+          "https://crossroadsdrugtesting.com/about-us/",
+          "https://crossroadsdrugtesting.com/duarte-ca/",
+          "https://www.yelp.com/biz/cross-roads-drug-and-alcohol-testing-duarte"
+        ]
+      }
+    },
+    {
+      "company": "Forensic Drug & Alcohol Testing",
+      "hq": "Chantilly, VA",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        77.0,
+        77.0,
+        77.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 63.5,
+      "n_tool_calls": 4,
+      "chars": {
+        "in": 22408,
+        "out": 1695,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company website and LinkedIn both show Forensic Drug & Alcohol Testing, LLC as a drug and alcohol testing administrator based in Chantilly, VA. LinkedIn lists a different street address from the website.",
+        "website": "https://www.fd-at.com/",
+        "what_it_does": "This is a third-party administrator (TPA) for workplace drug and alcohol testing. It offers turnkey program management for DOT-mandated and non-DOT testing. Services include policy review, a nationwide network of collection sites with mobile collection, SAMHSA-certified labs, and Medical Review Officer access. Customers are government and private businesses of all sizes.",
+        "customers_in_aviation": "unknown - DOT-mandated testing is offered, but the pages I read don't name aviation or any other industry",
+        "business_model": "services",
+        "revenue_type": "unknown - likely recurring program-management fees plus per-test charges, but the pages I read don't say",
+        "employees": "11-50 (LinkedIn company size band; LinkedIn shows 14 employees on the platform)",
+        "founded": "2007",
+        "ownership": "unknown - LinkedIn lists the type as Partnership; the website gives no ownership details, so it is probably independent",
+        "sources": [
+          "https://www.fd-at.com/",
+          "https://www.linkedin.com/company/forensic-drug-&-alcohol-testing-llc",
+          "https://www.fd-at.com/locations/category/Virginia",
+          "https://www.bizapedia.com/va/forensic-drug-and-alcohol-testing-llc.html"
+        ]
+      }
+    },
+    {
+      "company": "DrugForce Screening",
+      "hq": "Shelby, NC",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        60.0,
+        60.0,
+        60.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 33.6,
+      "n_tool_calls": 4,
+      "chars": {
+        "in": 26608,
+        "out": 1848,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company website and directory listings show DrugForce Screening, Inc., a drug testing and TPA business at 941 Wyke Road, Shelby, NC. It also has a Rutherfordton office.",
+        "website": "https://drugforcescreening.com/",
+        "what_it_does": "DrugForce Screening is a drug testing and collection facility and third party administrator (TPA). It runs DOT and non-DOT tests (urine, hair, saliva, alcohol, DNA) and helps employers set up drug-free workplace programs. Its customers are local employers, nursing students, and individuals. It also lists background checks.",
+        "customers_in_aviation": "unknown. It does DOT testing, which can cover transport employers, but no aviation customers are named.",
+        "business_model": "services (drug test collection, TPA program administration, background checks)",
+        "revenue_type": "transactional (per-test fees), with some recurring employer program work. This is inferred, not stated.",
+        "employees": "about 2 (Dun & Bradstreet snippet, est. revenue $120K). I did not see any other source.",
+        "founded": "2007 (LinkedIn, ZoomInfo and D&B snippets)",
+        "ownership": "unknown. It appears to be a small independent business, but no source confirms this.",
+        "sources": [
+          "https://drugforcescreening.com/",
+          "https://www.dandb.com/businessdirectory/drugforcescreeninginc-shelby-nc-27186215.html",
+          "https://www.linkedin.com/company/drugforce-screening-inc",
+          "https://www.zoominfo.com/pic/drugforce-screening-inc/353084701",
+          "https://www.chamberofcommerce.com/business-directory/north-carolina/shelby/drug-testing-service/2032570794-drugforce-screening-inc"
+        ]
+      }
+    },
+    {
+      "company": "American Drug Testing",
+      "hq": "Walterboro/Charleston, SC",
+      "searcher": "pursue",
+      "agent": "review",
+      "scores": [
+        59.0,
+        56.0,
+        59.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 66.4,
+      "n_tool_calls": 7,
+      "chars": {
+        "in": 59073,
+        "out": 2223,
+        "model_calls": 7
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company website lists its headquarters at 753 Bells Hwy, Walterboro, SC. A Charleston-area office and a Charleston SC state registration also appear in the results.",
+        "website": "http://www.americandrugtesting.net/",
+        "what_it_does": "It provides drug and alcohol testing, DOT consortium and random-pool programs, DOT physicals, Clearinghouse services, and background checks. It also does legal/court-ordered and paternity testing. Customers are employers in many industries, trucking companies and individual drivers, and private individuals. It uses a network of 975 collection sites nationwide.",
+        "customers_in_aviation": "no. The DOT pages I read name only truck drivers and trucking companies, and the other pages I saw don't mention aviation.",
+        "business_model": "services (drug-testing and compliance program administration)",
+        "revenue_type": "mix of recurring compliance (random pool and consortium programs) and transactional (per-test and walk-in testing)",
+        "employees": "unknown (no source I read gave a headcount)",
+        "founded": "Sources conflict. The yellowpages listing says 1988, and the Bizapedia snippet shows a South Carolina filing date of Oct 16, 1992.",
+        "ownership": "unknown (appears independent, but I found no confirmation)",
+        "sources": [
+          "http://www.americandrugtesting.net/",
+          "https://americandrugtesting.net/dot-regulated-businesses",
+          "https://americandrugtesting.net/about",
+          "https://americandrugtesting.net/locations",
+          "https://www.bizapedia.com/sc/american-drug-testing-inc.html",
+          "https://www.yellowpages.com/walterboro-sc/mip/american-drug-testing-458892372",
+          "https://www.chamberofcommerce.com/united-states/south-carolina/north-charleston/drug-testing-service/27492284-american-drug-testing"
+        ]
+      }
+    },
+    {
+      "company": "TSS, Inc. (The Safety Specialists)",
+      "hq": "Ketchikan, AK",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        74.0,
+        68.0,
+        74.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 72.1,
+      "n_tool_calls": 8,
+      "chars": {
+        "in": 118489,
+        "out": 2270,
+        "model_calls": 8
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Company website and LinkedIn both list TSS, Inc. The Safety Specialists at 120 Carlanna Lake Rd, Ketchikan, AK. Its services match the safety and drug-testing business.",
+        "website": "https://tss-safety.com/",
+        "what_it_does": "TSS is a safety services provider and Third-Party Administrator. It offers workplace drug and alcohol testing, DOT consortium management, background checks, DNA testing, CPR/first aid, and online and in-person safety training. Customers are employers, public agencies, schools and families. They include marine, shipbuilding and transportation firms in Alaska and clients across the US.",
+        "customers_in_aviation": "unknown. The pages I read mention DOT-regulated programs and marine and shipbuilding clients, but they don't name aviation or FAA clients.",
+        "business_model": "services (testing and program administration, training, consortium management)",
+        "revenue_type": "recurring compliance (DOT consortium and random-testing program management) plus transactional testing and training fees",
+        "employees": "11-50 (LinkedIn company size band). The Ketchikan Marine Industry directory lists 10. RocketReach lists 3 (likely unreliable).",
+        "founded": "1999 (company website). LinkedIn lists 1998.",
+        "ownership": "independent/owner-led (LinkedIn type 'Self-Owned'; the website's leadership section mentions an owner-CEO)",
+        "sources": [
+          "https://tss-safety.com/",
+          "https://tss-safety.com/about-us/",
+          "https://tss-safety.com/services/workplace/",
+          "https://in.linkedin.com/company/tss-inc-the-safety-specialists",
+          "https://ketchikan-marine-industry.com/listing/tss-inc-the-safety-specialists/",
+          "https://rocketreach.co/tss-inc-the-safety-specialists-management_b443c60efde1e892"
+        ]
+      }
+    },
+    {
+      "company": "Hayes Instrument Service",
+      "hq": "Billerica, MA",
+      "searcher": "review",
+      "agent": "pursue",
+      "scores": [
+        65.0,
+        68.0,
+        60.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 26.3,
+      "n_tool_calls": 8,
+      "chars": {
+        "in": 60326,
+        "out": 2359,
+        "model_calls": 6
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company website and directories list Hayes Instrument Service, Inc., a calibration and repair lab at 530 Boston Rd, Billerica, MA. This matches the name, business and location.",
+        "website": "http://hayesinstruments.com/",
+        "what_it_does": "It calibrates and repairs electronic test equipment, and also gauges and physical-measurement instruments (electrical, RF, temperature, medical/biotech, mechanical/dimensional). It works from a 12,000 sq ft lab in Billerica and offers pick-up/delivery and on-site service across New England. It also sells, rents and leases refurbished test equipment. It holds ISO/IEC 17025 (A2LA) accreditation and ISO 9001 certification.",
+        "customers_in_aviation": "unknown \u2013 the pages I read don't name any customer industries or aviation customers. It is compliant with 10CFR Part 21, which is a nuclear-related regulation.",
+        "business_model": "services (calibration and repair), plus a smaller used/refurbished equipment sales and rental business",
+        "revenue_type": "mix of recurring compliance (periodic calibration) and transactional repair and equipment sales. The sources don't confirm contract structure.",
+        "employees": "About 17 on LinkedIn (company-size band 11-50); about 23 in the Kona Equity estimate (search snippet only)",
+        "founded": "1979 (company website). LinkedIn lists 1977.",
+        "ownership": "LinkedIn lists the type as self-owned. This suggests independent/owner-led, but I found no confirmation.",
+        "sources": [
+          "http://hayesinstruments.com/",
+          "https://hayesinstruments.com/introduction.pl",
+          "https://hayesinstruments.com/capabilities.pl",
+          "https://www.linkedin.com/company/hayes-instrument-service",
+          "https://www.konaequity.com/company/hayes-instrument-service-inc-4391677410/",
+          "https://calibration-labs.com/labs/usa/hayes-instrument-service-inc-2117-01/"
+        ]
+      }
+    },
+    {
+      "company": "Tra-Cal",
+      "hq": "Gaithersburg, MD",
+      "searcher": "review",
+      "agent": "pursue",
+      "scores": [
+        63.0,
+        68.0,
+        63.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 33.4,
+      "n_tool_calls": 4,
+      "chars": {
+        "in": 25402,
+        "out": 1824,
+        "model_calls": 3
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company website and LinkedIn both show Tra-Cal, an ISO 17025 calibration lab at 8577 Atlas Dr, Gaithersburg, MD. The Gaithersburg location matches.",
+        "website": "https://www.tra-cal.com/",
+        "what_it_does": "Tra-Cal is an ISO/IEC 17025-accredited lab. It calibrates and repairs electronic test and measurement equipment, with a focus on RF/microwave equipment. It also sells, rents and leases new and reconditioned equipment. It calibrates in the lab and on-site, and offers pickup and delivery. Customers include NASA, the DoD and Navy, research institutions, telecom and satellite firms, life sciences companies, and data centers.",
+        "customers_in_aviation": "partly: the site has an Aerospace and Defense industry page, and customers include NASA and DoD. No airline or MRO customers are confirmed.",
+        "business_model": "mix: calibration and repair services, plus equipment sales and leasing",
+        "revenue_type": "mix of recurring compliance and transactional work. Calibration is recurring and compliance-driven, and repairs and equipment sales are transactional. Not confirmed by the sources.",
+        "employees": "11-50 (LinkedIn company size band; LinkedIn lists 14 employees)",
+        "founded": "1988 (LinkedIn)",
+        "ownership": "independent/owner-led. LinkedIn lists it as privately held and veteran-owned and operated. A directory snippet describes it as a service-disabled veteran-owned small business.",
+        "sources": [
+          "https://www.tra-cal.com/",
+          "https://www.linkedin.com/company/tra-cal-lab",
+          "https://www.allbiz.com",
+          "https://www.yelp.com/biz/nsca-tra-cal-gaithersburg-2"
+        ]
+      }
+    },
+    {
+      "company": "Patron Compliance Solutions",
+      "hq": "Fort Myers, FL",
+      "searcher": "review",
+      "agent": "drop",
+      "scores": [
+        56.0,
+        62.0,
+        62.0
+      ],
+      "hard_fail": "Not aviation-related: serves FMCSA-regulated trucking/motor carriers with no aviation customers.",
+      "flags": [
+        "size: likely too small or too large",
+        "location differs from the export: check it is the right company"
+      ],
+      "found": true,
+      "seconds": 62.6,
+      "n_tool_calls": 7,
+      "chars": {
+        "in": 82763,
+        "out": 2142,
+        "model_calls": 6
+      },
+      "profile": {
+        "found": true,
+        "location_matches": false,
+        "match_note": "Name matches a single DOT/FMCSA compliance firm, formerly Admin 2000, Inc. Its website lists Jacksonville, FL as HQ, not Fort Myers. I found no aviation link.",
+        "website": "https://patroncompliance.com/",
+        "what_it_does": "Third-party administrator (C/TPA) for DOT/FMCSA compliance. Services include driver qualification files, MVRs, Clearinghouse queries, a drug and alcohol testing consortium, mock audits, Florida drug-free workplace programs and telematics. Customers are trucking and motor carrier fleets, from owner-operators to multi-yard fleets, across all 50 states.",
+        "customers_in_aviation": "no. Customers are FMCSA-regulated motor carriers and fleets, and I saw no aviation customers.",
+        "business_model": "services (outsourced compliance administration), with some telematics resale",
+        "revenue_type": "recurring compliance (consortium and compliance plans, plus \u00e0 la carte services). The sources don't state this outright.",
+        "employees": "2-10 (LinkedIn company size). The website's About page lists a six-person management team.",
+        "founded": "2024 per LinkedIn (the company is formerly Admin 2000, Inc. and the website cites 30+ years of experience, so it likely operated earlier under the old name)",
+        "ownership": "independent/owner-led (website describes it as Florida-based and family-owned, with an owner who is also Director of Compliance)",
+        "sources": [
+          "https://patroncompliance.com/",
+          "https://patroncompliance.com/contact/",
+          "https://patroncompliance.com/about/",
+          "https://www.linkedin.com/company/patron-compliance-solutions-llc",
+          "https://www.chamberofcommerce.com/business-directory/florida/jacksonville/coaching-center/2033257442-patron-compliance-solutions"
+        ]
+      }
+    },
+    {
+      "company": "Heartland Oxygen Systems",
+      "hq": "Overland Park, KS",
+      "searcher": "drop",
+      "agent": "drop",
+      "scores": [
+        20.0,
+        20.0,
+        20.0
+      ],
+      "hard_fail": "Not aviation-related: veterinary, wastewater and water-treatment equipment manufacturer with no aviation customers.",
+      "flags": [
+        "size: likely too small or too large",
+        "business model: manufacturing/equipment"
+      ],
+      "found": true,
+      "seconds": 16.5,
+      "n_tool_calls": 3,
+      "chars": {
+        "in": 20182,
+        "out": 1707,
+        "model_calls": 3
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Company website and LinkedIn both show Heartland Oxygen Systems, an oxygen and ozone generator maker at 8948 Bond St, Overland Park, KS. This matches the given location.",
+        "website": "https://heartlandoxygen.com/",
+        "what_it_does": "It designs and manufactures single-phase, high-pressure oxygen and ozone generators for commercial and industrial uses. Its main market is veterinary clinics and hospitals. Other markets are wastewater oxygen systems and small ozone systems for water purification and odor control.",
+        "customers_in_aviation": "no. Customers are veterinary, wastewater and water-treatment buyers, and no aviation customers appear in the sources.",
+        "business_model": "manufacturing",
+        "revenue_type": "transactional (equipment sales). This is inferred, because the sources don't state it.",
+        "employees": "2-10 (LinkedIn company size; LinkedIn shows 2 employees on the platform)",
+        "founded": "2010 (LinkedIn; a directory listing also says 2010)",
+        "ownership": "Privately held and apparently independent. A directory snippet says it was spun off from Adaptive Ozone Solutions Inc. I did not confirm the current ownership.",
+        "sources": [
+          "https://heartlandoxygen.com/",
+          "https://www.linkedin.com/company/heartland-oxygen-systems-llc",
+          "https://tradiecorner.com/us/directory/business-commercial-services/heartland-oxygen-systems-llc-us-business",
+          "https://www.chamberofcommerce.com/business-directory/kansas/overland-park/corporate-office/2032562185-heartland-oxygen-systems-llc"
+        ]
+      }
+    },
+    {
+      "company": "Aviation Resource Management",
+      "hq": "Franklin Lakes, NJ",
+      "searcher": "drop",
+      "agent": "drop",
+      "scores": [
+        66.0,
+        69.0,
+        69.0
+      ],
+      "hard_fail": "Operator business: runs private jet charter and aircraft management under its own FAA Part 135 certificate, which the thesis excludes.",
+      "flags": [
+        "business model: manufacturing/equipment"
+      ],
+      "found": true,
+      "seconds": 32.2,
+      "n_tool_calls": 5,
+      "chars": {
+        "in": 55988,
+        "out": 1721,
+        "model_calls": 5
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company website and LinkedIn both give 808 High Mountain Rd, Franklin Lakes NJ as HQ. The business is an aircraft charter and management operator with aircraft at Teterboro.",
+        "website": "https://www.armcharter.com/",
+        "what_it_does": "Operates private jet charter and aircraft management (also aircraft acquisition) under its own FAA Part 135 certificate, with a managed fleet based at Teterboro Airport. Customers are executive and private travellers and aircraft owners. It is audited to IS-BAO and Wyvern standards.",
+        "customers_in_aviation": "partly. It serves aircraft owners and charter clients, who are business aviation users and not aviation companies.",
+        "business_model": "operator (charter and aircraft management services)",
+        "revenue_type": "mix of transactional charter revenue and recurring aircraft management fees. This is inferred and not stated by the company.",
+        "employees": "11-50 (LinkedIn company size band; LinkedIn lists 13 employee profiles)",
+        "founded": "1989",
+        "ownership": "independent/owner-led. The company's About page describes it as owner-operated, and LinkedIn lists it as privately held.",
+        "sources": [
+          "https://www.armcharter.com/",
+          "https://www.armcharter.com/about",
+          "https://www.linkedin.com/company/aviation-resource-management",
+          "https://luxurylifestyle.com/directory/aviation-resource-management.html"
+        ]
+      }
+    },
+    {
+      "company": "Heritage Aviation Advisors",
+      "hq": "Los Angeles, CA",
+      "searcher": "drop",
+      "agent": "drop",
+      "scores": [
+        55.0,
+        60.0,
+        52.0
+      ],
+      "hard_fail": "Early-stage: founded 2024 with only 2-10 employees, so not a mature search-fund-sized business.",
+      "flags": [
+        "size: likely too small or too large"
+      ],
+      "found": true,
+      "seconds": 13.1,
+      "n_tool_calls": 4,
+      "chars": {
+        "in": 39069,
+        "out": 1573,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Company website and LinkedIn both describe a private-jet advisory firm. LinkedIn lists the headquarters as Los Angeles, CA, which matches the given location.",
+        "website": "https://heritageaviationadvisors.com/",
+        "what_it_does": "Private aviation advisory and charter brokerage. Its main product is the Signature Flight Fund, which gives clients direct-market pricing and advice across charter, jet cards, fractional ownership and hours programs. Customers are individuals, families, family offices and corporate executives who buy private flights.",
+        "customers_in_aviation": "partly \u2013 customers are private-jet flyers (HNWIs, family offices, corporates) and their assistants, not aviation businesses",
+        "business_model": "services (advisory and charter brokerage)",
+        "revenue_type": "transactional (charter and flight-fund purchases). Possibly some prepaid-fund recurrence, but the sources don't confirm this.",
+        "employees": "2-10 (LinkedIn company size)",
+        "founded": "2024 (LinkedIn)",
+        "ownership": "independent/owner-led (founder-led, privately held per LinkedIn)",
+        "sources": [
+          "https://heritageaviationadvisors.com/",
+          "https://www.heritageaviationadvisors.com/about",
+          "https://www.linkedin.com/company/heritage-aviation-advisors",
+          "https://app.hellogoodwin.com/brokers/987408/heritage-aviation-advisors"
+        ]
+      }
+    },
+    {
+      "company": "Clipper Aviation",
+      "hq": "Los Angeles, CA",
+      "searcher": "drop",
+      "agent": "drop",
+      "scores": [
+        56.0,
+        50.0,
+        53.0
+      ],
+      "hard_fail": "Operator business: runs Part 135 private charter flights and an MRO (Part 145 repair station).",
+      "flags": [
+        "business model: manufacturing/equipment"
+      ],
+      "found": true,
+      "seconds": 32.9,
+      "n_tool_calls": 5,
+      "chars": {
+        "in": 42180,
+        "out": 1927,
+        "model_calls": 4
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "Charter and Part 145 maintenance operator at Van Nuys Airport, Los Angeles. This is consistent across its website, LinkedIn and PrivCo. A separate fuel wholesaler and a flight school share the name.",
+        "website": "https://www.clipperaviation.com/",
+        "what_it_does": "Clipper Aviation runs private charter flights under a Part 135 certificate, using King Air 350 aircraft. PrivCo also lists an SF50 Vision Jet. It also runs an FAA Part 145 repair station for jet, turboprop and piston aircraft, with avionics work, a parts department, and hangar and tie-down space. Customers are private and executive air travelers, plus general aviation aircraft owners and operators who need maintenance.",
+        "customers_in_aviation": "yes. Charter clients are travelers, and maintenance clients are aircraft owners and operators, including charter operators.",
+        "business_model": "mix: charter operator plus repair/maintenance services, with some hangar and storage rental",
+        "revenue_type": "transactional. Charter trips and maintenance work are billed per job. A charter membership program exists, but I did not see its terms.",
+        "employees": "LinkedIn lists 51-200 employees, but only 22 profiles are linked to the company. The website team page names roughly 30 staff.",
+        "founded": "2021 (LinkedIn)",
+        "ownership": "unknown. LinkedIn says privately held, and the website names two presidents. I found no evidence of PE or group ownership.",
+        "sources": [
+          "https://www.clipperaviation.com/",
+          "https://www.clipperaviation.com/about-us/",
+          "https://www.privco.com/company/clipper-aviation",
+          "https://www.linkedin.com/company/clipperaviation"
+        ]
+      }
+    },
+    {
+      "company": "NexAir Avionics",
+      "hq": "Plymouth, MA",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        60.0,
+        60.0,
+        60.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 61.7,
+      "n_tool_calls": 7,
+      "chars": {
+        "in": 72638,
+        "out": 2021,
+        "model_calls": 7
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company website lists an FAA avionics repair station, NexAir Avionics, at Plymouth Municipal Airport, 246 S. Meadow Rd, Plymouth, MA. This matches the given name, line of business and location.",
+        "website": "https://nexairavionics.com/",
+        "what_it_does": "It is an FAA-certified avionics repair station and installation shop. It sells and installs Garmin and Avidyne \"smart panel\" upgrades, and does RVSM certification, repairs and Cirrus restoration work. Customers are owners and operators of general aviation aircraft: Cirrus, Beechcraft, Cessna, turboprops and helicopters. It also has a paramilitary page and an affiliated used-parts store, NexAir AeroParts.",
+        "customers_in_aviation": "yes - all customers are aircraft owners and operators in general aviation, with some helicopter and paramilitary work",
+        "business_model": "mix: repair and installation services with avionics equipment sales and parts resale",
+        "revenue_type": "project (panel upgrades and installations) plus transactional (parts sales and repairs). RVSM work may recur, but this is unconfirmed.",
+        "employees": "about 3 (Buzzfile estimate, which looks low for a 15,000 sq ft shop); the company site doesn't give a headcount",
+        "founded": "2007",
+        "ownership": "independent/owner-led. The founder is listed as general manager and member of the LLC (Buzzfile, company site).",
+        "sources": [
+          "https://nexairavionics.com/",
+          "https://nexairavionics.com/discover-nexair/management-team/",
+          "https://www.buzzfile.com",
+          "https://www.nexairaeroparts.com/pages/about-us"
+        ]
+      }
+    },
+    {
+      "company": "Flite Instruments & Avionics",
+      "hq": "Mesa, AZ",
+      "searcher": "pursue",
+      "agent": "pursue",
+      "scores": [
+        60.0,
+        60.0,
+        60.0
+      ],
+      "hard_fail": null,
+      "flags": [],
+      "found": true,
+      "seconds": 39.3,
+      "n_tool_calls": 6,
+      "chars": {
+        "in": 59803,
+        "out": 1973,
+        "model_calls": 6
+      },
+      "profile": {
+        "found": true,
+        "location_matches": true,
+        "match_note": "The company website and the Aerolist and FAA directory listings agree on the name, avionics and instrument repair, and Mesa AZ (4927 E Falcon Dr). The FAA record shows a different Mesa street address.",
+        "website": "https://fliteinstruments.com/",
+        "what_it_does": "Flite Instruments and Avionics is an FAA Part 145 repair station. It installs avionics and upgrades panels, and it repairs and overhauls aircraft instruments. It calls itself Arizona's #1 Garmin dealer. Its customers appear to be aircraft owners and operators who need quotes for their own aircraft.",
+        "customers_in_aviation": "yes, all work is on aircraft avionics and instruments",
+        "business_model": "services, repair/overhaul with avionics installation and Garmin dealer sales",
+        "revenue_type": "project and transactional, per-job installs and repairs",
+        "employees": "unknown, no source gave a headcount",
+        "founded": "unknown. Cybo says 2007. An Arizona LLC with this name was filed 2015 and is listed inactive (Bizapedia). These sources conflict.",
+        "ownership": "unknown, probably independent and owner-led, but no source confirms this",
+        "sources": [
+          "https://fliteinstruments.com/",
+          "https://aerolist.aero/mesa/flite-instruments-avionics",
+          "https://vhmx.virtualhangar.com/repair-stations/dba-flite-instruments-and-and-avionics-6fir926c",
+          "https://www.cybo.com/US-biz/flite-instruments",
+          "https://www.bizapedia.com/az/flite-instruments-and-avionics-llc.html",
+          "https://aea.net/memberdetails.asp?ID=5549"
+        ]
+      }
+    }
+  ]
+}
