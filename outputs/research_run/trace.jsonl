@@ -1,118 +1,118 @@
-{"t": 1796428854.99, "step": "start", "mode": "research", "n": 57, "runs": 3, "thesis": "Aviation services - recurring, regulation-driven B2B services and data for MROs and operators"}
-{"t": 1796428855.91, "step": "research", "company": "ch-aviation", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search"], "seconds": 40.8, "sources": 3}
-{"t": 1796428855.91, "step": "score", "company": "ch-aviation", "total": 94.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.91, "step": "research", "company": "PartsBase", "found": true, "tool_calls": ["web_search", "read_page", "web_search", "read_page", "read_page", "read_page"], "seconds": 31.1, "sources": 6}
-{"t": 1796428855.91, "step": "score", "company": "PartsBase", "total": 80.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.92, "step": "research", "company": "GlobalAir.com", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page"], "seconds": 15.3, "sources": 5}
-{"t": 1796428855.92, "step": "score", "company": "GlobalAir.com", "total": 78.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.92, "step": "research", "company": "AvBuyer", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page", "read_page", "web_search"], "seconds": 38.2, "sources": 4}
-{"t": 1796428855.92, "step": "score", "company": "AvBuyer", "total": 61.0, "decision": "pursue", "votes": ["pursue", "pursue", "review"], "hard_fail": null}
-{"t": 1796428855.92, "step": "research", "company": "AIC Title Service", "found": true, "tool_calls": ["web_search", "read_page", "web_search", "read_page"], "seconds": 21.9, "sources": 5}
-{"t": 1796428855.92, "step": "score", "company": "AIC Title Service", "total": 87.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.92, "step": "research", "company": "Insured Aircraft Title Service", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page"], "seconds": 23.6, "sources": 5}
-{"t": 1796428855.93, "step": "score", "company": "Insured Aircraft Title Service", "total": 87.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.93, "step": "research", "company": "Aviapages", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page", "web_search", "read_page", "web_search", "read_page"], "seconds": 56.7, "sources": 7}
-{"t": 1796428855.93, "step": "score", "company": "Aviapages", "total": 77.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.93, "step": "research", "company": "Plane Finder", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "web_search", "read_page", "read_page", "read_page", "read_page"], "seconds": 109.7, "sources": 5}
-{"t": 1796428855.93, "step": "score", "company": "Plane Finder", "total": 60.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.93, "step": "research", "company": "AirNav Systems (RadarBox)", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "read_page"], "seconds": 24.5, "sources": 5}
-{"t": 1796428855.94, "step": "score", "company": "AirNav Systems (RadarBox)", "total": 81.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.94, "step": "research", "company": "iFlightPlanner", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "web_search", "read_page", "read_page", "read_page", "read_page"], "seconds": 52.0, "sources": 5}
-{"t": 1796428855.94, "step": "score", "company": "iFlightPlanner", "total": 66.0, "decision": "pursue", "votes": ["drop", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.94, "step": "research", "company": "AirlineApps", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page", "web_search", "read_page"], "seconds": 26.6, "sources": 5}
-{"t": 1796428855.94, "step": "score", "company": "AirlineApps", "total": 77.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.94, "step": "research", "company": "Airline Economics", "found": true, "tool_calls": ["web_search", "read_page", "web_search", "read_page", "read_page"], "seconds": 24.1, "sources": 5}
-{"t": 1796428855.95, "step": "score", "company": "Airline Economics", "total": 64.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.95, "step": "research", "company": "mba Aviation", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page", "read_page"], "seconds": 53.6, "sources": 4}
-{"t": 1796428855.95, "step": "score", "company": "mba Aviation", "total": 84.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.95, "step": "research", "company": "PASSUR Aerospace", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page"], "seconds": 18.3, "sources": 3}
-{"t": 1796428855.95, "step": "score", "company": "PASSUR Aerospace", "total": 86.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.95, "step": "research", "company": "GPMS (Foresight MX)", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "web_search", "read_page", "read_page"], "seconds": 45.0, "sources": 6}
-{"t": 1796428855.96, "step": "score", "company": "GPMS (Foresight MX)", "total": 72.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.96, "step": "research", "company": "Spectro / Jet-Care", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "read_page", "web_search"], "seconds": 37.2, "sources": 5}
-{"t": 1796428855.96, "step": "score", "company": "Spectro / Jet-Care", "total": 80.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.96, "step": "research", "company": "QOCO Systems", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "web_search", "read_page"], "seconds": 66.3, "sources": 5}
-{"t": 1796428855.96, "step": "score", "company": "QOCO Systems", "total": 83.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.96, "step": "research", "company": "Predictronics", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page"], "seconds": 33.8, "sources": 4}
-{"t": 1796428855.97, "step": "score", "company": "Predictronics", "total": 63.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.97, "step": "research", "company": "Aerogility", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page", "read_page"], "seconds": 34.3, "sources": 4}
-{"t": 1796428855.97, "step": "score", "company": "Aerogility", "total": 75.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.97, "step": "research", "company": "AviaCost", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page"], "seconds": 22.0, "sources": 4}
-{"t": 1796428855.97, "step": "score", "company": "AviaCost", "total": 60.0, "decision": "pursue", "votes": ["pursue", "drop", "pursue"], "hard_fail": null}
-{"t": 1796428855.97, "step": "research", "company": "AircraftPost", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "read_page"], "seconds": 54.5, "sources": 4}
-{"t": 1796428855.98, "step": "score", "company": "AircraftPost", "total": 70.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.98, "step": "research", "company": "AirInsight.com", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page", "read_page", "web_search"], "seconds": 21.9, "sources": 4}
-{"t": 1796428855.98, "step": "score", "company": "AirInsight.com", "total": 75.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.98, "step": "research", "company": "Visual Approach Analytics", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page"], "seconds": 34.3, "sources": 4}
-{"t": 1796428855.98, "step": "score", "company": "Visual Approach Analytics", "total": 72.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.98, "step": "research", "company": "Milanamos", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page"], "seconds": 25.8, "sources": 6}
-{"t": 1796428855.99, "step": "score", "company": "Milanamos", "total": 78.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.99, "step": "research", "company": "Predictive Aviation Analytics Inc.", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page"], "seconds": 34.4, "sources": 5}
-{"t": 1796428855.99, "step": "score", "company": "Predictive Aviation Analytics Inc.", "total": 60.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.99, "step": "research", "company": "StorkJet", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page"], "seconds": 17.5, "sources": 5}
-{"t": 1796428855.99, "step": "score", "company": "StorkJet", "total": 87.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428855.99, "step": "research", "company": "Nordic Reliability", "found": true, "tool_calls": ["web_search", "web_search", "read_page"], "seconds": 14.0, "sources": 5}
-{"t": 1796428856.0, "step": "score", "company": "Nordic Reliability", "total": 39.0, "decision": "drop", "votes": ["drop", "drop", "drop"], "hard_fail": "Not aviation-related (no aviation customers; sells to power, industrial and data-center users) and appears early-stage (founded 2026)."}
-{"t": 1796428856.0, "step": "research", "company": "Apex Oil Lab", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page", "web_search", "web_search", "read_page", "read_page"], "seconds": 74.2, "sources": 7}
-{"t": 1796428856.0, "step": "score", "company": "Apex Oil Lab", "total": 48.0, "decision": "drop", "votes": ["drop", "drop", "drop"], "hard_fail": "Not aviation-related: customers are industrial, automotive, marine, mining and other non-aviation markets."}
-{"t": 1796428856.0, "step": "research", "company": "MRT Laboratories", "found": true, "tool_calls": ["web_search", "read_page", "web_search", "read_page", "read_page", "web_search"], "seconds": 47.9, "sources": 6}
-{"t": 1796428856.0, "step": "score", "company": "MRT Laboratories", "total": 59.0, "decision": "drop", "votes": ["drop", "review", "drop"], "hard_fail": "not aviation-related"}
-{"t": 1796428856.0, "step": "research", "company": "MyFAA.com", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page"], "seconds": 12.3, "sources": 4}
-{"t": 1796428856.01, "step": "score", "company": "MyFAA.com", "total": 81.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428856.01, "step": "research", "company": "FindAircraft.com", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page"], "seconds": 32.6, "sources": 6}
-{"t": 1796428856.01, "step": "score", "company": "FindAircraft.com", "total": 63.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428856.01, "step": "research", "company": "Jet Advisors", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "web_search", "read_page"], "seconds": 30.1, "sources": 5}
-{"t": 1796428856.01, "step": "score", "company": "Jet Advisors", "total": 56.0, "decision": "review", "votes": ["review", "pursue", "review"], "hard_fail": null}
-{"t": 1796428856.01, "step": "research", "company": "Guardian Jet", "found": true, "tool_calls": ["web_search", "read_page", "web_search", "read_page"], "seconds": 16.9, "sources": 5}
-{"t": 1796428856.02, "step": "score", "company": "Guardian Jet", "total": 79.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428856.02, "step": "research", "company": "CoachAir Aviation Intelligence", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page", "read_page"], "seconds": 59.1, "sources": 4}
-{"t": 1796428856.02, "step": "score", "company": "CoachAir Aviation Intelligence", "total": 75.0, "decision": "drop", "votes": ["drop", "drop", "drop"], "hard_fail": "Early-stage: controlled alpha testing with about 12 early adopters, no confirmed paid deployment"}
-{"t": 1796428856.02, "step": "research", "company": "Aviation Data Solutions", "found": true, "tool_calls": ["web_search", "read_page", "read_page"], "seconds": 18.9, "sources": 2}
-{"t": 1796428856.02, "step": "score", "company": "Aviation Data Solutions", "total": 72.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428856.02, "step": "research", "company": "Aviation Analytics", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "web_search", "read_page", "web_search"], "seconds": 69.3, "sources": 2}
-{"t": 1796428856.02, "step": "score", "company": "Aviation Analytics", "total": 78.0, "decision": "drop", "votes": ["drop", "drop", "drop"], "hard_fail": "Early-stage and likely one-person: founded 2024, site describes a single founder, no staff found."}
-{"t": 1796428856.03, "step": "research", "company": "Avint - Aviation Intelligence", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page"], "seconds": 26.3, "sources": 3}
-{"t": 1796428856.03, "step": "score", "company": "Avint - Aviation Intelligence", "total": 69.0, "decision": "drop", "votes": ["pursue", "drop", "drop"], "hard_fail": "Early-stage startup: 1-10 employees, tiny seed round in Mar 2026, unproven maturity"}
-{"t": 1796428856.03, "step": "research", "company": "Roche Aviation", "found": true, "tool_calls": ["web_search", "read_page", "read_page"], "seconds": 17.7, "sources": 4}
-{"t": 1796428856.03, "step": "score", "company": "Roche Aviation", "total": 62.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428856.03, "step": "research", "company": "BF Aerospace", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page", "web_search", "read_page", "read_page", "read_page"], "seconds": 52.2, "sources": 5}
-{"t": 1796428856.03, "step": "score", "company": "BF Aerospace", "total": 70.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428856.03, "step": "research", "company": "Aerosecure Maintenance & Avionics", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "read_page", "web_search", "read_page", "web_search", "read_page"], "seconds": 81.0, "sources": 6}
-{"t": 1796428856.04, "step": "score", "company": "Aerosecure Maintenance & Avionics", "total": 52.0, "decision": "drop", "votes": ["drop", "review", "drop"], "hard_fail": "Operator-type MRO/repair station business; thesis buys service/data providers, not MROs themselves."}
-{"t": 1796428856.04, "step": "research", "company": "Air Sense Avionics", "found": true, "tool_calls": ["web_search", "read_page", "read_page"], "seconds": 27.3, "sources": 5}
-{"t": 1796428856.04, "step": "score", "company": "Air Sense Avionics", "total": 50.0, "decision": "review", "votes": ["review", "review", "drop"], "hard_fail": null}
-{"t": 1796428856.04, "step": "research", "company": "Neubert Aero Corp", "found": true, "tool_calls": ["web_search", "read_page", "web_search", "read_page", "read_page"], "seconds": 63.0, "sources": 5}
-{"t": 1796428856.04, "step": "score", "company": "Neubert Aero Corp", "total": 73.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428856.04, "step": "research", "company": "APEX Waterjetting Global", "found": true, "tool_calls": ["web_search", "read_page", "web_search", "read_page", "read_page"], "seconds": 22.6, "sources": 4}
-{"t": 1796428856.05, "step": "score", "company": "APEX Waterjetting Global", "total": 40.0, "decision": "review", "votes": ["review", "drop", "review"], "hard_fail": null}
-{"t": 1796428856.05, "step": "research", "company": "Crossroads Drug and Alcohol Testing", "found": true, "tool_calls": ["web_search", "read_page", "read_page"], "seconds": 25.1, "sources": 4}
-{"t": 1796428856.05, "step": "score", "company": "Crossroads Drug and Alcohol Testing", "total": 62.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428856.05, "step": "research", "company": "Forensic Drug & Alcohol Testing", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page"], "seconds": 63.5, "sources": 4}
-{"t": 1796428856.05, "step": "score", "company": "Forensic Drug & Alcohol Testing", "total": 77.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428856.05, "step": "research", "company": "DrugForce Screening", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search"], "seconds": 33.6, "sources": 5}
-{"t": 1796428856.05, "step": "score", "company": "DrugForce Screening", "total": 60.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428856.06, "step": "research", "company": "American Drug Testing", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "read_page", "read_page", "web_search"], "seconds": 66.4, "sources": 7}
-{"t": 1796428856.06, "step": "score", "company": "American Drug Testing", "total": 59.0, "decision": "review", "votes": ["review", "drop", "review"], "hard_fail": null}
-{"t": 1796428856.06, "step": "research", "company": "TSS, Inc. (The Safety Specialists)", "found": true, "tool_calls": ["web_search", "read_page", "web_search", "web_search", "read_page", "read_page", "web_search", "read_page"], "seconds": 72.1, "sources": 6}
-{"t": 1796428856.06, "step": "score", "company": "TSS, Inc. (The Safety Specialists)", "total": 74.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428856.06, "step": "research", "company": "Hayes Instrument Service", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page", "read_page", "read_page", "read_page"], "seconds": 26.3, "sources": 6}
-{"t": 1796428856.06, "step": "score", "company": "Hayes Instrument Service", "total": 65.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428856.06, "step": "research", "company": "Tra-Cal", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page"], "seconds": 33.4, "sources": 4}
-{"t": 1796428856.07, "step": "score", "company": "Tra-Cal", "total": 63.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428856.07, "step": "research", "company": "Patron Compliance Solutions", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "read_page", "web_search", "read_page"], "seconds": 62.6, "sources": 5}
-{"t": 1796428856.07, "step": "score", "company": "Patron Compliance Solutions", "total": 56.0, "decision": "drop", "votes": ["drop", "drop", "drop"], "hard_fail": "Not aviation-related: serves FMCSA-regulated trucking/motor carriers with no aviation customers."}
-{"t": 1796428856.07, "step": "research", "company": "Heartland Oxygen Systems", "found": true, "tool_calls": ["web_search", "read_page", "read_page"], "seconds": 16.5, "sources": 4}
-{"t": 1796428856.07, "step": "score", "company": "Heartland Oxygen Systems", "total": 20.0, "decision": "drop", "votes": ["drop", "drop", "drop"], "hard_fail": "Not aviation-related: veterinary, wastewater and water-treatment equipment manufacturer with no aviation customers."}
-{"t": 1796428856.07, "step": "research", "company": "Aviation Resource Management", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page"], "seconds": 32.2, "sources": 4}
-{"t": 1796428856.08, "step": "score", "company": "Aviation Resource Management", "total": 66.0, "decision": "drop", "votes": ["drop", "drop", "drop"], "hard_fail": "Operator business: runs private jet charter and aircraft management under its own FAA Part 135 certificate, which the thesis excludes."}
-{"t": 1796428856.08, "step": "research", "company": "Heritage Aviation Advisors", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page"], "seconds": 13.1, "sources": 4}
-{"t": 1796428856.08, "step": "score", "company": "Heritage Aviation Advisors", "total": 55.0, "decision": "drop", "votes": ["drop", "pursue", "drop"], "hard_fail": "Early-stage: founded 2024 with only 2-10 employees, so not a mature search-fund-sized business."}
-{"t": 1796428856.08, "step": "research", "company": "Clipper Aviation", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "read_page"], "seconds": 32.9, "sources": 4}
-{"t": 1796428856.08, "step": "score", "company": "Clipper Aviation", "total": 56.0, "decision": "drop", "votes": ["drop", "drop", "drop"], "hard_fail": "Operator business: runs Part 135 private charter flights and an MRO (Part 145 repair station)."}
-{"t": 1796428856.08, "step": "research", "company": "NexAir Avionics", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "web_search", "read_page", "read_page"], "seconds": 61.7, "sources": 4}
-{"t": 1796428856.08, "step": "score", "company": "NexAir Avionics", "total": 60.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428856.09, "step": "research", "company": "Flite Instruments & Avionics", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page", "read_page", "web_search"], "seconds": 39.3, "sources": 6}
-{"t": 1796428856.09, "step": "score", "company": "Flite Instruments & Avionics", "total": 60.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
-{"t": 1796428856.09, "step": "checkpoint_1_written", "file": "approved.json"}
-{"t": 1796428856.09, "step": "checkpoint_1_auto_approved_DEMO_ONLY"}
-{"t": 1796428856.1, "step": "drafts_written", "status": "pending_human_review"}
+{"t": 1796430429.58, "step": "start", "mode": "research", "n": 57, "runs": 3, "thesis": "Aviation services - recurring, regulation-driven B2B services and data for MROs and operators"}
+{"t": 1796430430.55, "step": "research", "company": "ch-aviation", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search"], "seconds": 40.8, "sources": 3}
+{"t": 1796430430.55, "step": "score", "company": "ch-aviation", "total": 94.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.55, "step": "research", "company": "PartsBase", "found": true, "tool_calls": ["web_search", "read_page", "web_search", "read_page", "read_page", "read_page"], "seconds": 31.1, "sources": 6}
+{"t": 1796430430.55, "step": "score", "company": "PartsBase", "total": 80.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.56, "step": "research", "company": "GlobalAir.com", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page"], "seconds": 15.3, "sources": 5}
+{"t": 1796430430.56, "step": "score", "company": "GlobalAir.com", "total": 78.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.56, "step": "research", "company": "AvBuyer", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page", "read_page", "web_search"], "seconds": 38.2, "sources": 4}
+{"t": 1796430430.56, "step": "score", "company": "AvBuyer", "total": 61.0, "decision": "pursue", "votes": ["pursue", "pursue", "review"], "hard_fail": null}
+{"t": 1796430430.56, "step": "research", "company": "AIC Title Service", "found": true, "tool_calls": ["web_search", "read_page", "web_search", "read_page"], "seconds": 21.9, "sources": 5}
+{"t": 1796430430.56, "step": "score", "company": "AIC Title Service", "total": 87.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.56, "step": "research", "company": "Insured Aircraft Title Service", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page"], "seconds": 23.6, "sources": 5}
+{"t": 1796430430.57, "step": "score", "company": "Insured Aircraft Title Service", "total": 87.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.57, "step": "research", "company": "Aviapages", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page", "web_search", "read_page", "web_search", "read_page"], "seconds": 56.7, "sources": 7}
+{"t": 1796430430.57, "step": "score", "company": "Aviapages", "total": 77.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.57, "step": "research", "company": "Plane Finder", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "web_search", "read_page", "read_page", "read_page", "read_page"], "seconds": 109.7, "sources": 5}
+{"t": 1796430430.57, "step": "score", "company": "Plane Finder", "total": 60.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.57, "step": "research", "company": "AirNav Systems (RadarBox)", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "read_page"], "seconds": 24.5, "sources": 5}
+{"t": 1796430430.58, "step": "score", "company": "AirNav Systems (RadarBox)", "total": 81.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.58, "step": "research", "company": "iFlightPlanner", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "web_search", "read_page", "read_page", "read_page", "read_page"], "seconds": 52.0, "sources": 5}
+{"t": 1796430430.58, "step": "score", "company": "iFlightPlanner", "total": 66.0, "decision": "pursue", "votes": ["drop", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.58, "step": "research", "company": "AirlineApps", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page", "web_search", "read_page"], "seconds": 26.6, "sources": 5}
+{"t": 1796430430.58, "step": "score", "company": "AirlineApps", "total": 77.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.58, "step": "research", "company": "Airline Economics", "found": true, "tool_calls": ["web_search", "read_page", "web_search", "read_page", "read_page"], "seconds": 24.1, "sources": 5}
+{"t": 1796430430.59, "step": "score", "company": "Airline Economics", "total": 64.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.59, "step": "research", "company": "mba Aviation", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page", "read_page"], "seconds": 53.6, "sources": 4}
+{"t": 1796430430.59, "step": "score", "company": "mba Aviation", "total": 84.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.59, "step": "research", "company": "PASSUR Aerospace", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page"], "seconds": 18.3, "sources": 3}
+{"t": 1796430430.59, "step": "score", "company": "PASSUR Aerospace", "total": 86.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.59, "step": "research", "company": "GPMS (Foresight MX)", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "web_search", "read_page", "read_page"], "seconds": 45.0, "sources": 6}
+{"t": 1796430430.59, "step": "score", "company": "GPMS (Foresight MX)", "total": 72.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.6, "step": "research", "company": "Spectro / Jet-Care", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "read_page", "web_search"], "seconds": 37.2, "sources": 5}
+{"t": 1796430430.6, "step": "score", "company": "Spectro / Jet-Care", "total": 80.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.6, "step": "research", "company": "QOCO Systems", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "web_search", "read_page"], "seconds": 66.3, "sources": 5}
+{"t": 1796430430.6, "step": "score", "company": "QOCO Systems", "total": 83.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.6, "step": "research", "company": "Predictronics", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page"], "seconds": 33.8, "sources": 4}
+{"t": 1796430430.6, "step": "score", "company": "Predictronics", "total": 63.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.61, "step": "research", "company": "Aerogility", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page", "read_page"], "seconds": 34.3, "sources": 4}
+{"t": 1796430430.61, "step": "score", "company": "Aerogility", "total": 75.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.61, "step": "research", "company": "AviaCost", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page"], "seconds": 22.0, "sources": 4}
+{"t": 1796430430.61, "step": "score", "company": "AviaCost", "total": 60.0, "decision": "pursue", "votes": ["pursue", "drop", "pursue"], "hard_fail": null}
+{"t": 1796430430.61, "step": "research", "company": "AircraftPost", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "read_page"], "seconds": 54.5, "sources": 4}
+{"t": 1796430430.61, "step": "score", "company": "AircraftPost", "total": 70.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.61, "step": "research", "company": "AirInsight.com", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page", "read_page", "web_search"], "seconds": 21.9, "sources": 4}
+{"t": 1796430430.62, "step": "score", "company": "AirInsight.com", "total": 75.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.62, "step": "research", "company": "Visual Approach Analytics", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page"], "seconds": 34.3, "sources": 4}
+{"t": 1796430430.62, "step": "score", "company": "Visual Approach Analytics", "total": 72.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.62, "step": "research", "company": "Milanamos", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page"], "seconds": 25.8, "sources": 6}
+{"t": 1796430430.62, "step": "score", "company": "Milanamos", "total": 78.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.62, "step": "research", "company": "Predictive Aviation Analytics Inc.", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page"], "seconds": 34.4, "sources": 5}
+{"t": 1796430430.63, "step": "score", "company": "Predictive Aviation Analytics Inc.", "total": 60.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.63, "step": "research", "company": "StorkJet", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page"], "seconds": 17.5, "sources": 5}
+{"t": 1796430430.63, "step": "score", "company": "StorkJet", "total": 87.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.63, "step": "research", "company": "Nordic Reliability", "found": true, "tool_calls": ["web_search", "web_search", "read_page"], "seconds": 14.0, "sources": 5}
+{"t": 1796430430.63, "step": "score", "company": "Nordic Reliability", "total": 39.0, "decision": "drop", "votes": ["drop", "drop", "drop"], "hard_fail": "Not aviation-related (no aviation customers; sells to power, industrial and data-center users) and appears early-stage (founded 2026)."}
+{"t": 1796430430.63, "step": "research", "company": "Apex Oil Lab", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page", "web_search", "web_search", "read_page", "read_page"], "seconds": 74.2, "sources": 7}
+{"t": 1796430430.64, "step": "score", "company": "Apex Oil Lab", "total": 48.0, "decision": "drop", "votes": ["drop", "drop", "drop"], "hard_fail": "Not aviation-related: customers are industrial, automotive, marine, mining and other non-aviation markets."}
+{"t": 1796430430.64, "step": "research", "company": "MRT Laboratories", "found": true, "tool_calls": ["web_search", "read_page", "web_search", "read_page", "read_page", "web_search"], "seconds": 47.9, "sources": 6}
+{"t": 1796430430.64, "step": "score", "company": "MRT Laboratories", "total": 59.0, "decision": "drop", "votes": ["drop", "review", "drop"], "hard_fail": "not aviation-related"}
+{"t": 1796430430.64, "step": "research", "company": "MyFAA.com", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page"], "seconds": 12.3, "sources": 4}
+{"t": 1796430430.64, "step": "score", "company": "MyFAA.com", "total": 81.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.64, "step": "research", "company": "FindAircraft.com", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page"], "seconds": 32.6, "sources": 6}
+{"t": 1796430430.64, "step": "score", "company": "FindAircraft.com", "total": 63.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.65, "step": "research", "company": "Jet Advisors", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "web_search", "read_page"], "seconds": 30.1, "sources": 5}
+{"t": 1796430430.65, "step": "score", "company": "Jet Advisors", "total": 56.0, "decision": "review", "votes": ["review", "pursue", "review"], "hard_fail": null}
+{"t": 1796430430.65, "step": "research", "company": "Guardian Jet", "found": true, "tool_calls": ["web_search", "read_page", "web_search", "read_page"], "seconds": 16.9, "sources": 5}
+{"t": 1796430430.65, "step": "score", "company": "Guardian Jet", "total": 79.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.65, "step": "research", "company": "CoachAir Aviation Intelligence", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page", "read_page"], "seconds": 59.1, "sources": 4}
+{"t": 1796430430.66, "step": "score", "company": "CoachAir Aviation Intelligence", "total": 75.0, "decision": "drop", "votes": ["drop", "drop", "drop"], "hard_fail": "Early-stage: controlled alpha testing with about 12 early adopters, no confirmed paid deployment"}
+{"t": 1796430430.66, "step": "research", "company": "Aviation Data Solutions", "found": true, "tool_calls": ["web_search", "read_page", "read_page"], "seconds": 18.9, "sources": 2}
+{"t": 1796430430.66, "step": "score", "company": "Aviation Data Solutions", "total": 72.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.66, "step": "research", "company": "Aviation Analytics", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "web_search", "read_page", "web_search"], "seconds": 69.3, "sources": 2}
+{"t": 1796430430.66, "step": "score", "company": "Aviation Analytics", "total": 78.0, "decision": "drop", "votes": ["drop", "drop", "drop"], "hard_fail": "Early-stage and likely one-person: founded 2024, site describes a single founder, no staff found."}
+{"t": 1796430430.66, "step": "research", "company": "Avint - Aviation Intelligence", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page"], "seconds": 26.3, "sources": 3}
+{"t": 1796430430.66, "step": "score", "company": "Avint - Aviation Intelligence", "total": 69.0, "decision": "drop", "votes": ["pursue", "drop", "drop"], "hard_fail": "Early-stage startup: 1-10 employees, tiny seed round in Mar 2026, unproven maturity"}
+{"t": 1796430430.67, "step": "research", "company": "Roche Aviation", "found": true, "tool_calls": ["web_search", "read_page", "read_page"], "seconds": 17.7, "sources": 4}
+{"t": 1796430430.67, "step": "score", "company": "Roche Aviation", "total": 62.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.67, "step": "research", "company": "BF Aerospace", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page", "web_search", "read_page", "read_page", "read_page"], "seconds": 52.2, "sources": 5}
+{"t": 1796430430.67, "step": "score", "company": "BF Aerospace", "total": 70.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.67, "step": "research", "company": "Aerosecure Maintenance & Avionics", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "read_page", "web_search", "read_page", "web_search", "read_page"], "seconds": 81.0, "sources": 6}
+{"t": 1796430430.67, "step": "score", "company": "Aerosecure Maintenance & Avionics", "total": 52.0, "decision": "drop", "votes": ["drop", "review", "drop"], "hard_fail": "Operator-type MRO/repair station business; thesis buys service/data providers, not MROs themselves."}
+{"t": 1796430430.68, "step": "research", "company": "Air Sense Avionics", "found": true, "tool_calls": ["web_search", "read_page", "read_page"], "seconds": 27.3, "sources": 5}
+{"t": 1796430430.68, "step": "score", "company": "Air Sense Avionics", "total": 50.0, "decision": "review", "votes": ["review", "review", "drop"], "hard_fail": null}
+{"t": 1796430430.68, "step": "research", "company": "Neubert Aero Corp", "found": true, "tool_calls": ["web_search", "read_page", "web_search", "read_page", "read_page"], "seconds": 63.0, "sources": 5}
+{"t": 1796430430.68, "step": "score", "company": "Neubert Aero Corp", "total": 73.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.68, "step": "research", "company": "APEX Waterjetting Global", "found": true, "tool_calls": ["web_search", "read_page", "web_search", "read_page", "read_page"], "seconds": 22.6, "sources": 4}
+{"t": 1796430430.68, "step": "score", "company": "APEX Waterjetting Global", "total": 40.0, "decision": "review", "votes": ["review", "drop", "review"], "hard_fail": null}
+{"t": 1796430430.68, "step": "research", "company": "Crossroads Drug and Alcohol Testing", "found": true, "tool_calls": ["web_search", "read_page", "read_page"], "seconds": 25.1, "sources": 4}
+{"t": 1796430430.69, "step": "score", "company": "Crossroads Drug and Alcohol Testing", "total": 62.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.69, "step": "research", "company": "Forensic Drug & Alcohol Testing", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page"], "seconds": 63.5, "sources": 4}
+{"t": 1796430430.69, "step": "score", "company": "Forensic Drug & Alcohol Testing", "total": 77.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.69, "step": "research", "company": "DrugForce Screening", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search"], "seconds": 33.6, "sources": 5}
+{"t": 1796430430.69, "step": "score", "company": "DrugForce Screening", "total": 60.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.69, "step": "research", "company": "American Drug Testing", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "read_page", "read_page", "web_search"], "seconds": 66.4, "sources": 7}
+{"t": 1796430430.7, "step": "score", "company": "American Drug Testing", "total": 59.0, "decision": "review", "votes": ["review", "drop", "review"], "hard_fail": null}
+{"t": 1796430430.7, "step": "research", "company": "TSS, Inc. (The Safety Specialists)", "found": true, "tool_calls": ["web_search", "read_page", "web_search", "web_search", "read_page", "read_page", "web_search", "read_page"], "seconds": 72.1, "sources": 6}
+{"t": 1796430430.7, "step": "score", "company": "TSS, Inc. (The Safety Specialists)", "total": 74.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.7, "step": "research", "company": "Hayes Instrument Service", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page", "read_page", "read_page", "read_page"], "seconds": 26.3, "sources": 6}
+{"t": 1796430430.7, "step": "score", "company": "Hayes Instrument Service", "total": 65.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.7, "step": "research", "company": "Tra-Cal", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page"], "seconds": 33.4, "sources": 4}
+{"t": 1796430430.71, "step": "score", "company": "Tra-Cal", "total": 63.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.71, "step": "research", "company": "Patron Compliance Solutions", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "read_page", "web_search", "read_page"], "seconds": 62.6, "sources": 5}
+{"t": 1796430430.71, "step": "score", "company": "Patron Compliance Solutions", "total": 56.0, "decision": "drop", "votes": ["drop", "drop", "drop"], "hard_fail": "Not aviation-related: serves FMCSA-regulated trucking/motor carriers with no aviation customers."}
+{"t": 1796430430.71, "step": "research", "company": "Heartland Oxygen Systems", "found": true, "tool_calls": ["web_search", "read_page", "read_page"], "seconds": 16.5, "sources": 4}
+{"t": 1796430430.71, "step": "score", "company": "Heartland Oxygen Systems", "total": 20.0, "decision": "drop", "votes": ["drop", "drop", "drop"], "hard_fail": "Not aviation-related: veterinary, wastewater and water-treatment equipment manufacturer with no aviation customers."}
+{"t": 1796430430.71, "step": "research", "company": "Aviation Resource Management", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "web_search", "read_page"], "seconds": 32.2, "sources": 4}
+{"t": 1796430430.72, "step": "score", "company": "Aviation Resource Management", "total": 66.0, "decision": "drop", "votes": ["drop", "drop", "drop"], "hard_fail": "Operator business: runs private jet charter and aircraft management under its own FAA Part 135 certificate, which the thesis excludes."}
+{"t": 1796430430.72, "step": "research", "company": "Heritage Aviation Advisors", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page"], "seconds": 13.1, "sources": 4}
+{"t": 1796430430.72, "step": "score", "company": "Heritage Aviation Advisors", "total": 55.0, "decision": "drop", "votes": ["drop", "pursue", "drop"], "hard_fail": "Early-stage: founded 2024 with only 2-10 employees, so not a mature search-fund-sized business."}
+{"t": 1796430430.72, "step": "research", "company": "Clipper Aviation", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "read_page"], "seconds": 32.9, "sources": 4}
+{"t": 1796430430.72, "step": "score", "company": "Clipper Aviation", "total": 56.0, "decision": "drop", "votes": ["drop", "drop", "drop"], "hard_fail": "Operator business: runs Part 135 private charter flights and an MRO (Part 145 repair station)."}
+{"t": 1796430430.72, "step": "research", "company": "NexAir Avionics", "found": true, "tool_calls": ["web_search", "web_search", "read_page", "read_page", "web_search", "read_page", "read_page"], "seconds": 61.7, "sources": 4}
+{"t": 1796430430.73, "step": "score", "company": "NexAir Avionics", "total": 60.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.73, "step": "research", "company": "Flite Instruments & Avionics", "found": true, "tool_calls": ["web_search", "read_page", "read_page", "read_page", "read_page", "web_search"], "seconds": 39.3, "sources": 6}
+{"t": 1796430430.73, "step": "score", "company": "Flite Instruments & Avionics", "total": 60.0, "decision": "pursue", "votes": ["pursue", "pursue", "pursue"], "hard_fail": null}
+{"t": 1796430430.74, "step": "checkpoint_1_written", "file": "approved.json"}
+{"t": 1796430430.74, "step": "checkpoint_1_auto_approved_DEMO_ONLY"}
+{"t": 1796430430.75, "step": "drafts_written", "status": "pending_human_review"}

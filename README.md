@@ -3,6 +3,10 @@
 MIT 15.071 The AI Edge, Fall 2026, Project 2 (generative and agentic AI). Team 23: Arthur Luetkemeyer,
 Jonathan Severns, Jose Manuel Garcia Olave. For: a data or ML engineer at a search fund.
 
+**Start here.** See what the agent produces in `outputs/research_run/research_profiles.md` (every company,
+its profile, sources and decision) and `outbox_drafts.json` (draft emails). The headline result is in
+`eval/headline.md`; the agent itself is `dealagent/research.py`.
+
 **Problem.** A searcher looking for an aviation-services company to buy exports long company lists from a
 sourcing platform. Each name must be researched on the web and judged against the fund's thesis (is it
 aviation, recurring revenue, 10 to 60 staff, independent, asset-light): about 20 minutes per company.
@@ -56,14 +60,16 @@ instructions; names of people, personal profile URLs, emails and phone numbers a
 
 ```bash
 pip install -r requirements.txt
-python -m dealagent run --research --export my_export.csv --out outputs/run1   # research, score, shortlist
+python -m dealagent run --export my_export.csv --out outputs/run1             # research, score, shortlist
 # edit outputs/run1/approved.json (checkpoint 1), then:
-python -m dealagent draft --out outputs/run1                                    # drafts, never sent
+python -m dealagent draft --export my_export.csv --out outputs/run1           # drafts, never sent
 python -m eval.run_research && python -m eval.headline && python -m eval.impact # evaluation
 python -m pytest -q                                                             # 15 tests, no network
 ```
 
 Any CSV works: the loader finds the name and location columns ("Company Name", "HQ Location", ...).
+`--legacy` runs the first version (scores the export's own descriptions); `eval/reference/` holds its
+results, kept only for comparison.
 `outputs/research_run/` holds a full sample run (shortlist, `research_profiles.md` with sources, drafts,
 trace). Model replies are cached in `.cache/` (not in git); a fresh run searches the live web, so results
 can differ.
