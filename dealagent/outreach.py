@@ -20,6 +20,8 @@ def draft(c: Company, card: ScoreCard) -> dict:
     hook = SEGMENT_HOOKS.get(c.segment, DEFAULT_HOOK)
     subject = f"Question about {c.company}"
     first_sentence = c.description.split(". ")[0].rstrip(".")  # researched profiles can be several sentences
+    if first_sentence.split(" ")[0] in ("It", "The", "This", "Its"):  # reads after a colon: "stood out: it ..."
+        first_sentence = first_sentence[0].lower() + first_sentence[1:]
     body = (
         "Hi {first_name},\n\n"
         f"I'm researching {hook}, and {c.company} stood out: {first_sentence}.\n\n"

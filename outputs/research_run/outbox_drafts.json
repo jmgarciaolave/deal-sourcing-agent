@@ -61,7 +61,7 @@
     "company_id": 6,
     "company": "Insured Aircraft Title Service",
     "subject": "Question about Insured Aircraft Title Service",
-    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and Insured Aircraft Title Service stood out: It provides aircraft title searches, escrow, FAA document preparation and filing, and title and lien clearing.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and Insured Aircraft Title Service stood out: it provides aircraft title searches, escrow, FAA document preparation and filing, and title and lien clearing.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
     "status": "pending_human_review",
     "placeholders": [
       "first_name",
@@ -89,7 +89,7 @@
     "company_id": 11,
     "company": "AirlineApps",
     "subject": "Question about AirlineApps",
-    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and AirlineApps stood out: It runs an online application service where pilots and other aviation job seekers fill in one application and submit it to many participating airlines.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
+    "body": "Hi {first_name},\n\nI'm researching how owners of small aviation-services businesses think about the next chapter of their company, and AirlineApps stood out: it runs an online application service where pilots and other aviation job seekers fill in one application and submit it to many participating airlines.\n\nI'm {sender_name}, {school_line}. This is a research conversation, not a pitch: I'd value 20 minutes to hear how you see your market and what has worked for you.\n\nWould a short call in the next two weeks be possible?\n\nThanks,\n{sender_name}",
     "status": "pending_human_review",
     "placeholders": [
       "first_name",
