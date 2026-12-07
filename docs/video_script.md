@@ -16,6 +16,6 @@ One line per slide. The same text is in the speaker notes of the deck.
 | 10 Recommendations | Arthur | 1:46-2:00 | Our recommendation: use it as the first screen with the searcher in control, fix the thesis, and test it next on a raw export of hundreds of names. Thank you. |
 
 **Recording notes**
-- Optional demo for slides 4 and 5: a screen capture of `python -m dealagent run --research` and of
+- Optional demo for slides 4 and 5: a screen capture of `python -m dealagent run` and of
   `outputs/research_run/research_profiles.md` and `outbox_drafts.json`.
 - Show no names of people, emails or phone numbers. The repository contains none.
